@@ -2,5 +2,7 @@
 
 _NOTE: If you're attending and your name is not here, add it!_
 
+
  1. [Erik Mogensen](Erik-Mogensen)
- * Your name here
+ 1. [Mike Amundsen](Mike-Amundsen)
+ 1. Your name here
