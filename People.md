@@ -7,4 +7,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Mike Amundsen](Mike-Amundsen)
  1. [Erlend Hamnaberg](Erlend Hamnaberg)
  1. [Eric Girard] (Eric Girard)
+ 1. [Guille Carlos] (Guille Carlos)
  1. Your name here
