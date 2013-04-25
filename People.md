@@ -9,4 +9,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Eric Girard] (Eric Girard)
  1. [Guille Carlos] (Guille Carlos)
  1. [Ted M. Young](Ted-M.-Young)
+ 1. [Eric Oestrich](Eric Oestrich)
  1. Your name here
