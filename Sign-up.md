@@ -8,9 +8,7 @@ If you're curious and want to see what it would be like to be cooped up with us 
 The next step (assuming you're still interested in this stuff) is to add your name to the [People](People) page (and your associated wiki page) here. Check out the existing pages to get an idea of what to add. No set rules here, but be sure to include something about yourself, some contact info and topics you'd like to talk about. You don't have to get it all done in one go, either. If all you have for now is your name, fine!
 
 ## Step 3: Register to reserve your spot at the event
-Because the whole idea behind RESTFest is that _everyone talks_, we usually keep the attendance rather low. last year there were under 40 people at the event. So, once you know you will be able to attend, you should head on over the Registration Page (once it's available, that is!) and sign up and pay to reserve your spot.
-
-NOTE: Don't worry that you don't see the page yet, it will be there soon!
+Because the whole idea behind RESTFest is that _everyone talks_, we usually keep the attendance rather low. last year there were under 40 people at the event. So, once you know you will be able to attend, you should head on over the [Registration Page](http://restfest2013.eventbrite.com/) and sign up and pay to reserve your spot.
 
 ## Step 4: Start working on your talks
 Remember, _everyone talks_ at RESTFest. You'll be expected to deliver at least a five-minute lightning talk so we can all hear about what your'e working on/thinking about. If you'd like to offer up a 30 minute "featured" talk, be sure to include the details on your "People Page." As we get close to the event (usually late summer), we'll decide which featured talks will be presented.
