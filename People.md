@@ -11,4 +11,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Ted M. Young](Ted-M.-Young)
  1. [Eric Oestrich](Eric Oestrich)
  1. [Michael Pratt](Michael-Pratt)
+ 1. [Howard Dierking](Howard-Dierking)
  1. Your name here
