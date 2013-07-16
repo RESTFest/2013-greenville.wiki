@@ -12,4 +12,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Eric Oestrich](Eric Oestrich)
  1. [Michael Pratt](Michael-Pratt)
  1. [Howard Dierking](Howard-Dierking)
+ 1. [Cameron Bytheway](https://github.com/CamShaft)
  1. Your name here
