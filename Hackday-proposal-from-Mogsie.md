@@ -39,31 +39,19 @@ Here's an example of an exchange between a client that's able to perform some wo
 
 Here, the agent starts by retrieving a list of work items, finds one, performs the work described and then reports back that the work completed.
 
-Now let's look at an example work order itself.  It's a Collection+JSON profile:
+Now let's look at an example work order itself. It's a JSON document:
 
     {
-      "collection" : 
+      "type-of-work": "sending-a-tweet"}
+      "input":
       {
-        "href" : "...",
-        "links: [
-          {"rel" : "profile",                 "href" : "http://.../work-order"},
-          {"rel" : "http://.../type-of-work", "href" : "http://.../send-a-tweet"}
-        ]
-        "items" :
-        [
-          {
-            "href" : "...",
-            "data" :
-            [
-              { "name" : "handle", "value" : "mogsie"},
-              { "name" : "message", "value" : "Hey, Erik, check this out!!"}
-            ],
-            "links" : [
-              {"rel" : "http://.../complete-work", "href" : "...", "prompt" : "Complete work"}
-            ]
-          }
-        ]
+        { "name" : "handle", "value" : "mogsie"},
+        { "name" : "message", "value" : "Hey, Erik, check this out!!"}
       }
+      "controls" :
+      [
+        { "complete-work": "..." }
+      ]
     }
  
 Things to note:
