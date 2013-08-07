@@ -39,26 +39,49 @@ Here's an example of an exchange between a client that's able to perform some wo
 
 Here, the agent starts by retrieving a list of work items, finds one, performs the work described and then reports back that the work completed.
 
-Now let's look at an example work order itself. It's a JSON document:
+Now let's look at an example work order itself.
+
+# Example work order
+
+It's a JSON document!
 
     {
-      "type-of-work": "sending-a-tweet"}
+      "type": "send-a-tweet"
       "input":
       {
-        { "name" : "handle", "value" : "mogsie"},
-        { "name" : "message", "value" : "Hey, Erik, check this out!!"}
+        "handle" : "mogsie",
+        "message": "Hey, Erik, check this out!!"
       }
-      "controls" :
-      [
-        { "complete-work": "..." }
-      ]
+      "start": "..."
+      "report-progress": "..."
+      "query-status": "..."
+      "complete": "..."
+      "fail": "..."
     }
  
 Things to note:
 
-1. The Collection+JSON profile is specified
-2. An additional link relation describes the type of work ("send-a-tweet") for agents to figure out if they are supposed to even attempt carrying out the work
-3. The `data` contains arbitrary information needed to carry out the work
-4. The `links` contain a link relation that indicates where the work 
+1. `type` provides agents with a way to understand domain specific types of work (here  "send-a-tweet") for agents to figure out if they are supposed to even attempt carrying out the work shown.
+2. The `input` contains arbitrary information needed to carry out the work; this is an open-ended JSON structure, which is specific to the domain of the worker.
+3. The rest of the attributes, (e.g. `start` and `complete`) identify resources that govern the work itself.  Each of these should be POSTed to using different types of documents.  These "controllers" allow the agent to inform the server about the agent's progress and ultimately complete the work.  Most of the specification for this media type describes what each of these attributes mean, and how they are used by agents.
+
+## `start`
+
+When this control is present, an agent SHOULD invoke it and await a successful response before work starts.  This control is added to work items where it is important that the same piece of work isn't worked on by two agents at the same time, by only responding successfully once.
+
+### Invoking
+
+POST (something ....) TBD
+
+## `report-progress`
+
+When this control is present, the agent MAY invoke it whenever it wants to report progress about the ...
+
+## `query-status`
+## `complete`
+## `fail`
+
+
+# Hack day
 
 to be continued
