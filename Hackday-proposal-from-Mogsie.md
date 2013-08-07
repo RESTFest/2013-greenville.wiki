@@ -19,6 +19,48 @@ Just like browsers understand HTML and CSS and so on, a machine-to-machine clien
 
 In this hackday we will be working with a media type which describes "work that needs to be done".  The type of work itself is left unspecified, just like Collection+JSON doesn't specify what things can be put in the collection.  The work can be anything, like turning on a light bulb or tweeting a message.
 
-# ...
+# Example interaction
 
+Here's an example of an exchange between a client that's able to perform some work, and a server that provides work orders.  Here "WORK_ORDER" signifies the media type that describes one piece of work that needs to be done.  The exchange is probably the simplest of exchanges.
+
+    > GET /work-queue
+    < 200 collection+json
+    # agent now has a collection of (open) work orders.
+    # In it /some-work-order is one of the items. 
+    > GET /some-work-order
+    < 200 WORK_ORDER
+    # agent now has a work order which we'll assume the agent knows how to handle
+    # it also finds out where to report completion of work (e.g. /some-work-order)
+    ...
+    # The agent has completed the work
+    > POST /some-work-order (some data)
+    < 200 OK
+    # Agent grabs another item from the queue, etc...
+
+Here, the agent starts by retrieving a list of work items, finds one, performs the work described and then reports back that the work completed.
+
+Now let's look at an example work order itself.  It's a Collection+JSON profile:
+
+    {
+      "collection" : 
+      {
+        "href" : "...",
+        "items" :
+        [
+          {
+            "href" : "...",
+            "data" :
+            [
+              { "name" : "handle", "value" : "mogsie"},
+              { "name" : "message", "value" : "Hey, Erik, check this out!!"}
+            ],
+            "links" : [
+              {"rel" : "work-complete", "href" : "...", "prompt" : "Complete work"}
+            ]
+          }
+        ]
+      }
+    }
+ 
+The work order itself 
 to be continued
