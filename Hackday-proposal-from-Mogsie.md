@@ -45,6 +45,10 @@ Now let's look at an example work order itself.  It's a Collection+JSON profile:
       "collection" : 
       {
         "href" : "...",
+        "links: [
+          {"rel" : "profile",                 "href" : "http://.../work-order"},
+          {"rel" : "http://.../type-of-work", "href" : "http://.../send-a-tweet"}
+        ]
         "items" :
         [
           {
@@ -55,12 +59,18 @@ Now let's look at an example work order itself.  It's a Collection+JSON profile:
               { "name" : "message", "value" : "Hey, Erik, check this out!!"}
             ],
             "links" : [
-              {"rel" : "work-complete", "href" : "...", "prompt" : "Complete work"}
+              {"rel" : "http://.../complete-work", "href" : "...", "prompt" : "Complete work"}
             ]
           }
         ]
       }
     }
  
-The work order itself 
+Things to note:
+
+1. The Collection+JSON profile is specified
+2. An additional link relation describes the type of work ("send-a-tweet") for agents to figure out if they are supposed to even attempt carrying out the work
+3. The `data` contains arbitrary information needed to carry out the work
+4. The `links` contain a link relation that indicates where the work 
+
 to be continued
