@@ -8,3 +8,4 @@ Deciding to build systems with REST isn't an endpoint. It isn't even really a go
 
 What are some patterns that emerge from thinking in resources? How can we reduce the economic cost of integration? What would a resource-oriented computing environment look like? This talk will be a quick journey through some next level thinking about REST, the Semantic Web, Linked Data and a resource-oriented software platform.
 
+![Brian Sletten](http://bosatsu.net/images/brian-new.jpg)
