@@ -1,0 +1,23 @@
+[[Erik Mogensen]]'s hackday proposal!
+
+h1. Abstract
+
+The hack day will center around a new media type designed for machine-to-machine interactions.  The media type describes "work that needs to be done".  When an agent receives a document of this type, it may find:
+1. what needs to be done
+2. any information about the work that needs to be done
+3. how progress about the work can be reported
+4. how to indicate that work has been completed
+
+Using this media type it will be possible to construct machine agents that, when given a fitting instance of the document, will be able to perform their (narrow) work, and report back upon completion, failure, etc.
+
+h1. Introduction
+
+In order to achieve machine-to-machine hypermedia, the media types and affordances need to be laid down so that messages can be exchanged and understood.
+
+Just like browsers understand HTML and CSS and so on, a machine-to-machine client needs to understand certain media types minted for machine work. An example of this is [Collection+JSON](http://amundsen.com/media-types/collection/) which allows machine clients to understand collections of other resources.
+
+In this hackday we will be working with a media type which describes "work that needs to be done".  The type of work itself is left unspecified, just like Collection+JSON doesn't specify what things can be put in the collection.  The work can be anything, like turning on a light bulb or tweeting a message.
+
+h1.  ...
+
+to be continued
