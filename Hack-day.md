@@ -21,7 +21,7 @@ In order to achieve machine-to-machine hypermedia, the media types and affordanc
 
 Just like browsers understand HTML and CSS and so on, a machine-to-machine agent needs to understand certain media types minted for machine work. An example of this is [Collection+JSON](http://amundsen.com/media-types/collection/) which allows machine clients to understand collections of things, and even manipulate them.
 
-In this hack day we will be working with a media type which describes "work that needs to be done".  The type of work itself is not defined in the media type definition; just as Collection+JSON doesn't specify what things are in the collection, be they blog posts or line items.  The work can be anything, like shutting down a server or tweeting a message.
+In this hack day we will be working with a media type which describes "work that needs to be done".  The type of work itself is not defined in the media type definition; just as Collection+JSON doesn't specify what things are in the collection, be they blog posts or line items.  The work can be anything, like deploying some code, shutting down a server or tweeting a message.
 
 (hopefully) we have a functioning server that has a collection of work waiting to be performed.  In this hack day we hope to get several agents that can perform some of the work, and maybe other servers that might provide other types of work too.
 
@@ -29,12 +29,12 @@ In this hack day we will be working with a media type which describes "work that
 
 Here's an example of an exchange between a client that's able to perform some work, and a server that provides work orders.  Here "WORK_ORDER" signifies the media type that describes one piece of work that needs to be done.  The exchange is probably the simplest of exchanges.
 
-Like a browser needs a home page, the agent starts out with the URL it was configured by its owner to start at.  In our example it sees a Collection+JSON of work items, retrieves the `vnd.WORK_ORDER` and performs the work, and finally reports back:
+Like a browser needs a home page, the agent starts out with the URL it was configured by its owner to start at.  In our example it sees a Collection+JSON which contains perhaps three or four items, retrieves one of the `vnd.WORK_ORDER`s, performs the work described in the work order, and finally reports back:
 
     > GET /work-queue
     < 200 OK Content-Type: collection+json
     # the agent is now looking at a collection of (open) work orders.
-    # In it /work-orders/su9fw is one of the items.  Follow that link:
+    # /work-orders/su9fw is one of the items.  Follow that link:
     > GET /work-orders/su9fw
     < 200 OK Content-Type: vnd.WORK_ORDER
     # agent is now looking at a work order which we'll assume the agent knows how to handle
