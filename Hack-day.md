@@ -107,7 +107,9 @@ When this control is present, an agent SHOULD invoke it and await a successful r
     ...
     { "about" : "something about the agent perhaps, for logging purposes" }
 
-TBD: how response codes should be interpreted (maybe)
+If the response is not successful, the agent MUST NOT start working on the work, and disregard the item.  In this case the agent should continue to find other work to do.
+
+For 5xx server errors, the client may of course retry at a later time, as specified in _HTTP_. For 4xx errors, the client should respond as appropriate.  In particular, a 409 CONFLICT typically indicates that the item is not available anymore, possibly because another agent has already started work.
 
 ### The `progress` control
 
