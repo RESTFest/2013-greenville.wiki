@@ -154,7 +154,9 @@ When the `fail` control is present, the agent SHOULD invoke it if it has started
 
 # (Proposed) Registry of Work Order Types:
 
-## `tag:workflow.mogsie.com,2010:examples/play-sound`
+The work order types MUST be URLs that SHOULD provide documentation about its intended use, inputs and outputs and other non-functional requirements.
+
+## `http://mogsie.com/static/workflow/play-sound`
 
 Plays a sound on a machine's speakers.
 
