@@ -21,5 +21,12 @@ Add your travel plans here. You can use this page to co-ordinate rides from the 
      <td>Sunday, Sep-22</td>
      <td>Proly staying at Hyatt, not sure yet.</td>
     </tr>
+    <tr>
+     <td>Joel Clermont</td>
+     <td>(Southwest flight 335)</td>
+     <td>Wednesday, Sep-18</td>
+     <td>Sunday, Sep-22</td>
+     <td>Staying at Hyatt</td>
+    </tr>
   </tbody>
 </table>
