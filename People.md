@@ -8,7 +8,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Erlend Hamnaberg](Erlend Hamnaberg)
  1. [Eric Girard] (Eric Girard)
  1. [Guille Carlos] (Guille Carlos)
- 1. [Ted M. Young](Ted-M.-Young)
+ 1. ~~[Ted M. Young](Ted-M.-Young)~~ Won't be able to make it. :(
  1. [Eric Oestrich](Eric Oestrich)
  1. [Michael Pratt](Michael-Pratt)
  1. [Howard Dierking](Howard-Dierking)
