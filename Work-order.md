@@ -107,6 +107,56 @@ If this happens, and the `cancel` control is present, the agent SHOULD invoke it
 
 When the `fail` control is present, the agent SHOULD invoke it if it has started progress on a work item, but is unable to complete for whatever reason.  This control informs that the work could not be completed, and the agent is no longer working on this work.
 
+## Example interaction
+
+Here's an example of an exchange between a client that's able to perform some work, and a server that provides work orders.  Here "WORK_ORDER" signifies the media type that describes one piece of work that needs to be done.  The exchange is probably the simplest of exchanges.
+
+Like a browser needs a home page, the agent starts out with the URL it was configured by its owner to start at.  In our example it sees a Collection+JSON which contains perhaps three or four items, retrieves one of the `vnd.WORK_ORDER`s, performs the work described in the work order, and finally reports back.
+
+First, this agent receives a collection+json.  Other agents might prefer other ways to discover work orders, e.g. atom feeds.
+
+    > GET /work-queue
+    < 200 OK Content-Type: collection+json
+    # the agent is now looking at a collection of (open) work orders.
+
+The agent finds the work order (using meta data in the collection), and selects one to work on. Let's say `/work-orders/su9fw` is one of the items:
+
+    # The robot follows that link:
+    > GET /work-orders/su9fw
+    < 200 OK Content-Type: application/vnd.mogsie.work-order+json
+    
+    {
+      "type": "http://mogsie.com/static/work/compile-some-code/nuget",
+      "input":
+      {
+        "source" : "http://github.com/tavis-software/Link",
+        "test": "Tavis.Link.nuspec"
+      }
+
+      "start": "/work-orders/su9fw/take",
+      "progress": "/work-orders/su9fw/progress",
+      "complete": "/work-orders/su9fw/completed",
+      "fail": "/work-orders/su9fw/failed"
+    }
+
+The agent is now looking at a work order which we'll assume the agent knows how to handle.  In other words it knows how to compile some code according to nuget; it knows where to pull the source.  The media type describes what to do with the `start`, `progress` links, etc.
+
+Since it contains the `start` hypermedia control, it is obliged to invoke it
+
+    > POST /work-orders/su9fw/take
+    > Content-Type: TBD:
+    < 204 NO CONTENT
+
+The agent can now start working.  Downloading stuff, compiling, deploying code, whatever it's told to do, whatever it's good at.
+
+Presumably the agent now performs the work described in the work order, and upon completion
+
+    # The agent has completed the work; in the work o
+    > POST /work-orders/su9fw/complete (some data)
+    < 204 NO CONTENT
+
+With the successful handoff of the work, the agent can go back to the queue to grab another item.
+
 # (Proposed) Registry of Work Order Types:
 
 The work order types MUST be URLs that SHOULD provide documentation about its intended use, inputs and outputs and other non-functional requirements.
