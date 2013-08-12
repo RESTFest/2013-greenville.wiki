@@ -1,77 +1,36 @@
-# Abstract
+# Work Orders
 
-The hack day will center around a new media type designed for machine-to-machine interactions.  The media type `vnd.WORK_ORDER` is pretty generic in nature, and falls under the domain of "workflow" or "job control".  Documents of the type `vnd.WORK_ORDER` will be provided by servers that have work that needs to be done; agents that are looking for work would find them somehow, and will react to the `vnd.WORK_ORDER` media type by performing the work described, and finally invoke the hypermedia controls contained therein.
- 
-The intended use of the media type is for agents that can perform some specialized task, like sending an e-mail, posting a tweet, sounding an alarm, powering on a cluster of machines or getting some information from a human being.
+## Abstract
 
-> meta comment. the term `vnd.WORK_ORDER` is a placeholder until I choose a good name.  Possibilities include `application/vnd.mogsie.work-order+json` and `application/workflow+json`;
+This document proposes a generic "Here is some work" document. It provides user agents with a clear way of identifying work, and what to do in order to complete the work, and what to do when work has completed.  It is intended to be consumed by client components that have been programmed to perform specific tasks.
 
-Put simply, the media type describes "work that needs to be done, and what to do when you're done".  When an agent receives a document of this type, it may find among other things:
+## Introduction
 
-1. what needs to be done
-2. any information about the work that needs to be done
-3. how progress about the work can be reported
-4. how to indicate that work has been completed
+In the context of workflow systems, there is a need for specialized workers (software programs) that perform a narrow task, like building some code, booting a server or sending an invoice.  In distributed workflow systems, these workers may be far apart, possibly under different jurisdictions, with no way of interacting.  A worker needs to be able to decide if the work solely based on a single interaction with the server, and then perform the work.  The media type `application/vnd.mogsie.work-order+json` aims to provide a simple format that allows servers and agents to gain a shared understanding that here is work that needs to be done.
 
-Using this media type it will be possible to construct machine agents (automotons) that, when they discover a `vnd.WORK_ORDER` document which conforms to the agent's requirements, will be able to perform their (narrow) work, and report back when they're done.
+Using this media type it will be possible to construct machine agents (automotons) that, when they discover a `application/vnd.mogsie.work-order+json` document which conforms to the agent's requirements, will be able to perform their (narrow) work, and report back when they're done.
 
-# Introduction
+## Work Orders
 
-In order to achieve machine-to-machine hypermedia, the media types and affordances need to be laid down so that messages can be exchanged and understood.
-
-Just like browsers understand HTML and CSS and so on, a machine-to-machine agent needs to understand certain media types minted for machine work. An example of this is [Collection+JSON](http://amundsen.com/media-types/collection/) which allows machine clients to understand collections of things, and even manipulate them.
-
-In this hack day we will be working with a media type which describes "work that needs to be done".  The type of work itself is not defined in the media type definition; just as Collection+JSON doesn't specify what things are in the collection, be they blog posts or line items.  The work can be anything, like deploying some code, shutting down a server or tweeting a message.
-
-(hopefully) we have a functioning server that has a collection of work waiting to be performed.  In this hack day we hope to get several agents that can perform some of the work, and maybe other servers that might provide other types of work too.
-
-# Example interaction
-
-Here's an example of an exchange between a client that's able to perform some work, and a server that provides work orders.  Here "WORK_ORDER" signifies the media type that describes one piece of work that needs to be done.  The exchange is probably the simplest of exchanges.
-
-Like a browser needs a home page, the agent starts out with the URL it was configured by its owner to start at.  In our example it sees a Collection+JSON which contains perhaps three or four items, retrieves one of the `vnd.WORK_ORDER`s, performs the work described in the work order, and finally reports back:
-
-    > GET /work-queue
-    < 200 OK Content-Type: collection+json
-    # the agent is now looking at a collection of (open) work orders.
-    # /work-orders/su9fw is one of the items.  Follow that link:
-    > GET /work-orders/su9fw
-    < 200 OK Content-Type: vnd.WORK_ORDER
-    # agent is now looking at a work order which we'll assume the agent knows how to handle
-    # it also finds out where to report completion of work (e.g. /work-orders/su9fw/complete)
-    ... the agent does what it was told ...
-    # The agent has completed the work; in the work o
-    > POST /work-orders/su9fw/complete (some data)
-    < 204 NO CONTENT
-    # Agent goes back to the queue, and grabs another item, and so on ad infinitum
-
-Here, the agent starts by finding a list of work items (`GET /work-queue`), finds one (`GET /work-orders/su9fw`), performs the work described and then invokes the hypermedia control in the work order to report back that the work completed (`/work-orders/su9fw/complete`).
-
-Now let's look at an example work order itself.
-
-# Example work order
-
-It's a JSON document!
+A simple work order may look like this:
 
     {
-      "type": "send-a-tweet"
-      "input":
-      {
-        "handle" : "mogsie",
-        "message": "Hey, Erik, check this out!!"
-      }
+      "type": ".../build-some-code",
+      "input": {
+        "source" : "https://exmample.com/example.git",
+        "revision" : "463a7b891ab678ffa07bc",
+        "type": "nodejs"
+      },
 
-      "start": "..."
-      "progress": "..."
-      "complete": "..."
-      "fail": "..."
+      "start": "/work-orders/31789abc/take",
+      "progress": "/work-orders/31789abc/report-progress",
+      "complete": "/work-orders/31789abc/completed",
+      "fail": "/work-orders/31789abc/failed"
     }
 
-# The attributes of the work order
-
 There are two main parts to a work order:
-* the input to the agent identifying the work to be done.
-* the hypermedia controls used to advance the state of the agent.
+* the input to the agent identifying the work to be done (`type` and `input`)
+* the hypermedia controls used to advance the state of the agent (the rest)
 
 ## Identifying the work to be done
 
@@ -79,17 +38,13 @@ The `type` and `input` attributes are all the worker needs to have in order to d
 
 ### The `type` attribute
 
-Type provides agents with a way to understand domain specific types of work (here "send-a-tweet") for agents to figure out if they are supposed to even attempt carrying out the work shown.
-
-There _will_ be a level of coupling between the agents themselves and the component responsible for enqueuing work for agents to discover.  This coupling will be where a lot of the the "domain specifics" and "semantics" will be.
+The MANDATORY type attribute describes the domain specific types of work.  Agents SHOULD use this information to figure out if they are supposed to even attempt carrying out the work shown.  The `type` attribute MUST be an absolute URI.
 
 It is expected that a registry of types be maintained to increase interoperability between workers.
 
-> consider requiring an URN or absolute URI for the type attribute.
-
 ### The `input` attribute
 
-This attribute contains arbitrary information needed to carry out the work; this is an open-ended JSON structure, which is specific to the domain of the worker.
+This optional attribute contains arbitrary information that is needed to carry out the work; this is an open-ended JSON structure, which is specific to the domain of the worker.
 
 The contents of the `input` will vary wildly depending on the `type` of work being described.  For a work order describing the need to _send a tweet_ the `input` might need to state the message of the tweet.  On the other hand, a work order describing that a certain sound should be played on the machine's internal speaker, probably has a URL for the sound.
 
@@ -167,23 +122,3 @@ Plays a sound on a machine's speakers.
 ### Output
 
 none
-
-# About the hack day
-
-It would be cool to have the attendees write small workers that can do various things like play sounds on their speakers, or take a photo with a webcam, or do face recognition on photographs, and have servers that pass out work to these agents as it sees fit.
-
-To do this, we would need a server that can add work to various queues; we would need to define some different types of work with their inputs and outputs; not very hard.
-
-It would also probably be useful to have a few simple workers written in JavaScript in a browser, and have all the attendees open up workers on their phones, laptops, tablets, and see the result; this should probably be done at the beginning, to ensure that the attendees have something to tinker with so that they can grasp the architecture of it all.
-
-Metacomment
-> At the moment there is no server that implements this; but it shouldn't be too hard to whip one up before REST Fest, at least one that provides the MUSTs.
->
-> An additional piece of this problem domain is that of deciding what work goes into what queue.
->
-> Traditional thinking might lead to an implementation where the server does all this, thus introducing the semantic coupling between the agents and the server.  A better and more decentralized idea is to build upon the notion of workers, and introduce a similar media type which deals exclusively with the assignment of work.  This allows a "decision maker" agent to literally be in control over the other "worker agents" by instructing the server about what work should be in what queues, based on what work completes where and so on.
->
-> This would allow the agents to again be decoupled from the server components (since the servers wouldn't know what on earth "send a tweet" is), and keep the coupling between agents.
-
-
-to be continued
