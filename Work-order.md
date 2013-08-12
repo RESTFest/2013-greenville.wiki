@@ -1,4 +1,4 @@
-# Work Orders
+# Work order
 
 ## Abstract
 
@@ -68,14 +68,23 @@ For 5xx server errors, the client may of course retry at a later time, as specif
 
 ### The `progress` control
 
-When this control is present, the agent MAY invoke it whenever it wants to report progress about the work.  Progress may be reported using a complete factor (a decimal from 0 to 1) and/or an estimate of how much time is left (in seconds):
+When this control is present, the agent MAY invoke it whenever it wants to report progress about the work.  Progress SHOULD be reported using a [Status document](https://github.com/tavis-software/Status/) `application/status+json` or `application/status+xml` document.
+
+> TBD: it would be nice to include an estimate of how much time is left (in seconds):
+
+> TBD: does this require the server to always accept both media types? Is this too restrictive?  how should the server indicate its preferred media type?  HAL, REL and Type to the rescue? Hmm...
 
     POST /...
-    Content-Type: TBD
+    Content-Type: application/status+json
 
-    { "factor": 0.7847, "remaining": 92 }
+    { "status" : {
+        "state" : "ok",
+        "progress" : "2/73",
+        "message" : "Checking out source code"
+      }
+    } 
 
-The response from this is a document that describes the current state of the work order (see `cancel`, below).
+The response from invoking this control is another document that describes the current state of the work order (see `cancel`, below), it is
 
 For long running work (e.g. several minutes) the agent SHOULD report progress every few minutes to ensure that the origin server doesn't think that the agent has died.
 
@@ -90,18 +99,31 @@ The format of the `complete` method is governed by the `type` of work.  Again, i
 
 A successful response indicates that the work has been handed off, and the agent can continue looking for work, typically by backing up a few paces.
 
-> TBD: response codes; if you get 200 here isn't the agent _really_ obliged to process the response?
+> TBD: If you POST to _/.../complete_ and get a 200 OK, isn't the agent really _obliged_ (per follow-your-nose) to process the response to continue to the next state?  Is it cheating to say that the agent should now "look for more work"?
 
 ### The `cancel` control
 
-Cancellation is something that happens in two phases.  First of all, the agent needs to be reporting its progress; the response from the progress MAY indicate that the server no longer wants the work to continue.
+Cancellation is what happens if the server decides that it no longer is interested in the completion of work.
+
+> Note: If the agent no longer wants to continue, use the `fail` control instead.
+
+Cancellation is something that happens in two phases.  Phase one happens as a response to the "progress" hypermedia control.  So to start things off, the agent needs to be reporting its progress. The response from the progress SHOULD be another Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the "state" to "error"
 
     200 OK
-    Content-Type: TBD
+    Content-Type: application/status+json
+    
+    { "status" : {
+        "state" : "error",
+       }
+    }
 
-    { "state" : "cancelled" }
+> TBD: Consider extending the "state" attribute of Status documents to include "cancelled".
 
-If this happens, and the `cancel` control is present, the agent SHOULD invoke it.  The `cancel` control informs the origin server that the agent successfully cancelled the work.  If the agent is unable to cancel the work, it should ignore the desire to cancel the work and `complete` the work as normal.
+If the Status document does indicate an error, the Agent should
+- stop working on whatever it is doing, in a graceful manner.
+- if the `cancel` control is present, the agent SHOULD invoke it.
+
+The `cancel` control informs the origin server that the agent successfully cancelled the work.  If the agent is unable to cancel the work, it should ignore the desire to cancel the work and `complete` the work as normal.
 
 ### The `fail` control
 
