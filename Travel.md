@@ -1,0 +1,27 @@
+# Travel #
+
+Add your travel plans here. You can use this page to co-ordinate rides from the airport(s), too.
+
+*Note: The Hyatt Regency offers a [complimentary shuttle service](http://greenville.hyatt.com/hyatt/hotels-greenville/services/transportation/index.jsp) from and to GSP airport.*
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Attendee</th>
+      <th>Flight/Details</th>
+      <th>Arrive</th>
+      <th>Leave</th>
+      <th>Note/Comments</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+     <td>Mike Amundsen</td>
+     <td>(driving rental car)</td>
+     <td>Wednesday, Sep-18</td>
+     <td>Sunday, Sep-22</td>
+     <td>Proly staying at Hyatt, not sure yet.</td>
+    </tr>
+  </tbody>
+</table>
