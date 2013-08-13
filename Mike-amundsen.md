@@ -25,7 +25,60 @@ An internationally-known author and lecturer, Amundsen is a recognized industry 
 </table>
 
 <h3>Proposed Talks</h3>
-<b>TBA</b>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Describing the Possible with ALPS</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">Moderate/Advanced</td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+<p>
+Now that the use of hypermedia is gaining traction, there is also a renewed interest in other ways
+to describe interactions between client and server. Some well-known examples are WSDL, WADL, and 
+Atom Service Documents. None of these have gained wide adoption (outside the enterprise) but
+they are still seen in the wild and discussed online.
+</p>
+<p>
+Now there is a new set of description formats appearing including Swagger, ioDocs, APIBlueprint, JSON-Home, and RSDL. All these designs have cropped up with the last year or so. What is it that all these attempts
+have in common? And why do we continue to generate new IDL-like formats for the same general purpose - to 
+describe Web interfaces? Maybe it is because these formats are attempting to describe the <b>wrong thing</b>.
+</p>
+<p>
+What if, instead of describing the details of a particular <i>instance</i> of a service, there was an
+IDL format that described the <i>service possibilities</i> within a problem domain? What if we could
+describe all the possible data elements and actions without having to commit to ensuring each and
+every possible resource for an implementation? What if we could decouple describing the domain from
+describing the implementation details?
+</p>
+<p>
+This talk covers the <i>Application-Level Profile Semantics</i> or ALPS IDL format. ALPS is designed
+to describe problem domains in ways that allow both client and server to "understand" and "code-for"
+all the possible transitions and data elements without having to constrain a server to a single
+workflow or implementation. ALPS is both protocol- and media type-agnostic; you can use the same
+IDL document to implement the solution using HTML for HTTP and Siren for WS. Servers are free
+to create their own solutions within the problem domain with a high degree of confidence and any client
+that also understands the same ALPS description will be able to successfully interact with that server -
+even if they have never "met" each other before.
+</p>
+<p>
+Is this really possible? Let's find out!
+</p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">(none)</td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">(available at event)</td>
+  </tr>
+</table>
 <!--
 <table>
   <tr>
