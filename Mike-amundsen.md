@@ -74,17 +74,18 @@ Is this really possible? Let's find out!
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-<a href="http://en.wikipedia.org/wiki/Interface_description_language">IDL</a>
-<a href="http://www.w3.org/TR/wsdl">Web Service Description Language (WSDL)</a>
-<a href="http://www.w3.org/Submission/wadl/">Web Application Description Langauge (WADL)</a>
-<a href="http://tools.ietf.org/html/rfc5023#section-8">Atom Service Documents</a>
-<a href="https://github.com/wordnik/swagger-core/wiki">Swagger</a>
-<a href="https://github.com/mashery/iodocs">ioDocs</a>
-<a href="https://github.com/apiaryio/api-blueprint/blob/master/API%20Blueprint%20Specification.md">API Blueprint</a>
-<a href="http://tools.ietf.org/html/draft-nottingham-json-home-03">JSON Home Documents</a>
-<a href="http://www.balisage.net/Proceedings/vol10/html/Robie01/BalisageVol10-Robie01.html">Resource Service Description Language (RSDL)</a>
-<a href="http://alps.io/spec/">Application-Level Profile Semantics (ALPS)</a>
-
+<ol>
+<li><a href="http://en.wikipedia.org/wiki/Interface_description_language">IDL</a></li>
+<li><a href="http://www.w3.org/TR/wsdl">Web Service Description Language (WSDL)</a></li>
+<li><a href="http://www.w3.org/Submission/wadl/">Web Application Description Langauge (WADL)</a></li>
+<li><a href="http://tools.ietf.org/html/rfc5023#section-8">Atom Service Documents</a></li>
+<li><a href="https://github.com/wordnik/swagger-core/wiki">Swagger</a></li>
+<li><a href="https://github.com/mashery/iodocs">ioDocs</a></li>
+<li><a href="https://github.com/apiaryio/api-blueprint/blob/master/API%20Blueprint%20Specification.md">API Blueprint</a></li>
+<li><a href="http://tools.ietf.org/html/draft-nottingham-json-home-03">JSON Home Documents</a></li>
+<li><a href="http://www.balisage.net/Proceedings/vol10/html/Robie01/BalisageVol10-Robie01.html">Resource Service Description Language (RSDL)</a></li>
+<li><a href="http://alps.io/spec/">Application-Level Profile Semantics (ALPS)</a></li>
+</ol>
     </td>
   </tr>
   <tr>
