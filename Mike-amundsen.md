@@ -41,8 +41,7 @@ Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In
     <td valign="top">
 <p>
 Now that the use of hypermedia is gaining traction, there is also a renewed interest in other ways
-to describe interactions between client and server. Some well-known examples are WSDL, WADL, and 
-Atom Service Documents. None of these have gained wide adoption (outside the enterprise) but
+to describe interactions between client and server. Some well-known examples are WSDL (2001), Atom Service Documents (2007), and WADL (2009). Few of these have gained wide adoption (outside the enterprise) but
 they are still seen in the wild and discussed online.
 </p>
 <p>
