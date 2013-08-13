@@ -8,13 +8,16 @@ Welcome to the 2013-greenville wiki!
  * [Talk Day Saturday](Talks)
  * [Closing Celebration](Closing-Celebration)
 
+
  * [Travel](wiki/Travel)
  * [Lodging](Lodging)
  * [Food](Food)
  * [Drinks/Dining Out](Drinks-Dining-Out)
  * [Snacks Onsite](Snacks-Onsite)
 
+
  * [People](wiki/People)
+
 
  * [Read about Unconferences](Unconference)
  * [What is RESTFest?](wiki/What-Is-RestFest)
