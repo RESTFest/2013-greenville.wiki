@@ -33,7 +33,7 @@ An internationally-known author and lecturer, Amundsen is a recognized industry 
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In_Five">Five-In-Five</a>) 
+Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
     </td>
   </tr>
   <tr>
