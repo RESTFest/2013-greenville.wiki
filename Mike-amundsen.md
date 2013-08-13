@@ -46,7 +46,7 @@ Atom Service Documents. None of these have gained wide adoption (outside the ent
 they are still seen in the wild and discussed online.
 </p>
 <p>
-Now there is a new set of description formats appearing including Swagger, ioDocs, APIBlueprint, JSON-Home, and RSDL. All these designs have cropped up with the last year or so. What is it that all these attempts
+Now there is a new set of description formats appearing including Swagger, ioDocs, API Blueprint, JSON-Home, and RSDL. All these designs have cropped up with the last year or so. What is it that all these attempts
 have in common? And why do we continue to generate new IDL-like formats for the same general purpose - to 
 describe Web interfaces? Maybe it is because these formats are attempting to describe the <b>wrong thing</b>.
 </p>
@@ -74,7 +74,19 @@ Is this really possible? Let's find out!
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">(none)</td>
+    <td valign="top">
+<a href="http://en.wikipedia.org/wiki/Interface_description_language">IDL</a>
+<a href="http://www.w3.org/TR/wsdl">Web Service Description Language (WSDL)</a>
+<a href="http://www.w3.org/Submission/wadl/">Web Application Description Langauge (WADL)</a>
+<a href="http://tools.ietf.org/html/rfc5023#section-8">Atom Service Documents</a>
+<a href="https://github.com/wordnik/swagger-core/wiki">Swagger</a>
+<a href="https://github.com/mashery/iodocs">ioDocs</a>
+<a href="https://github.com/apiaryio/api-blueprint/blob/master/API%20Blueprint%20Specification.md">API Blueprint</a>
+<a href="http://tools.ietf.org/html/draft-nottingham-json-home-03">JSON Home Documents</a>
+<a href="http://www.balisage.net/Proceedings/vol10/html/Robie01/BalisageVol10-Robie01.html">Resource Service Description Language (RSDL)</a>
+<a href="http://alps.io/spec/">Application-Level Profile Semantics (ALPS)</a>
+
+    </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
