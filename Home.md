@@ -1,6 +1,7 @@
 Welcome to the 2013-greenville wiki!
 
  * [**RESTFest.org**](http://www.restfest.org/)
+ * [People](wiki/People)
  * [Agenda](Agenda)
  * [Hack Day Thursday(draft)](Hack Day)
  * [Stack Day Friday](Stack-Day)
