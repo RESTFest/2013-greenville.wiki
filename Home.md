@@ -11,7 +11,7 @@ Welcome to the 2013-greenville wiki!
  * [Travel](wiki/Travel)
  * [Lodging](Lodging)
  * [Food](Food)
- * [Drinks/Dining Out[(Drinks-Dining-Out)
+ * [Drinks/Dining Out](Drinks-Dining-Out)
  * [Snacks Onsite](Snacks-Onsite)
 
  * [People](wiki/People)
