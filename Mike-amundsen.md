@@ -67,7 +67,7 @@ that also understands the same ALPS description will be able to successfully int
 even if they have never "met" each other before.
 </p>
 <p>
-Is this really possible? Let's find out!
+Is this possible? Does it solve a real problem? Let's find out!
 </p>
     </td>
   </tr>
