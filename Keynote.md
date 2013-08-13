@@ -1,6 +1,6 @@
-## Brian Sletten ##
+### Brian Sletten ###
 
-REST is Just the Beginning
+#### REST is Just the Beginning ####
 
 Deciding to build systems with REST isn't an endpoint. It isn't even really a goal. It is means to an end and a doorway to resource-oriented thinking. Hypermedia and Uniform Interfaces give us loosely-coupled and predictable systems but push the complexity of data integration to the client. The economic cost of integrating multiple sources remains high. Thin resource abstractions end at the HTTP boundary.
 
