@@ -45,7 +45,7 @@ to describe interactions between client and server. Some well-known examples are
 they are still seen in the wild and discussed online.
 </p>
 <p>
-Now there is a new set of description formats appearing including Swagger, ioDocs, API Blueprint, JSON-Home, and RSDL. All these designs have cropped up with the last year or so. What is it that all these attempts
+Now there is a new set of description formats appearing including Swagger (2010?), ioDocs (2012), API Blueprint (2013), JSON-Home (2013), and RSDL (2013). All these designs have cropped up with the last year or so. What is it that all these attempts
 have in common? And why do we continue to generate new IDL-like formats for the same general purpose - to 
 describe Web interfaces? Maybe it is because these formats are attempting to describe the <b>wrong thing</b>.
 </p>
@@ -57,7 +57,7 @@ every possible resource for an implementation? What if we could decouple describ
 describing the implementation details?
 </p>
 <p>
-This talk covers the <i>Application-Level Profile Semantics</i> or ALPS IDL format. ALPS is designed
+This talk covers the <i>Application-Level Profile Semantics</i> or ALPS (2013) IDL format. ALPS is designed
 to describe problem domains in ways that allow both client and server to "understand" and "code-for"
 all the possible transitions and data elements without having to constrain a server to a single
 workflow or implementation. ALPS is both protocol- and media type-agnostic; you can use the same
