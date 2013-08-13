@@ -45,7 +45,7 @@ to describe interactions between client and server. Some well-known examples are
 they are still seen in the wild and discussed online.
 </p>
 <p>
-Now there is a new set of description formats appearing including Swagger (2010?), RESTDEesc (2011), ioDocs (2012), API Blueprint (2013), JSON-Home (2013), RSDL (2013) and even JSON Hyper-Schema (2013). All these designs have cropped up with the last year or so. What is it that all these attempts
+Now there is a new set of description formats appearing including Swagger (2010?), RESTDesc (2011), ioDocs (2012), API Blueprint (2013), JSON-Home (2013), RSDL (2013) and even JSON Hyper-Schema (2013). All these designs have cropped up with the last year or so. What is it that all these attempts
 have in common? And why do we continue to generate new IDL-like formats for the same general purpose - to 
 describe Web interfaces? Maybe it is because these formats are attempting to describe the <b>wrong thing</b>.
 </p>
