@@ -1,5 +1,25 @@
 Welcome to the 2013-greenville wiki!
 
+<table>
+<tr>
+<td valign="top">
+  <p>
+    <a href="http://restfest.org">REST Fest</a> is an unconference developed by 
+    <a href="http://twitter.com/mamund" title="@mamund">Mike Amundsen</a> and 
+    <a href="http://twitter.com/bligbluehat" title="@bigbluehat">Benjamin Young</a>.
+  </p>
+  <p>
+    Our objective is to give people interested in REST, Hypermedia APIs, 
+    crafting web service APIs, or any related topics a chance to get together in 
+    an informal setting to share ideas, trade stories, and show examples of 
+    current work.
+  </p>
+</td>
+<td>
+</td>
+</tr>
+</table>
+
  * [**RESTFest.org**](http://www.restfest.org/)
  * [People](wiki/People)
  * [Agenda](wiki/Agenda)
