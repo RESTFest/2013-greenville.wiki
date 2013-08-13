@@ -13,7 +13,6 @@ Welcome to the 2013-greenville wiki!
  * [Food](wiki/Food)
  * [Drinks/Dining Out](wiki/Drinks-Dining-Out)
  * [Snacks Onsite](wiki/Snacks-Onsite)
- * [People](wiki/People)
  * [Read about Unconferences](wiki/Unconference)
  * [What is RESTFest?](wiki/What-Is-RestFest)
  * [How Do I Sign Up for RESTFest 2013?](wiki/Sign-Up)
