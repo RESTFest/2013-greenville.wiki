@@ -21,4 +21,4 @@
 * [Hyper](https://github.com/timshadel/hyper), a simple hypermedia format
 * Using SPDY with hypermedia APIs for maximum performance and caching
 * Real-time Hypermedia APIs
-* [JSONt](http://camshaft.github.io/jsont/#default), a json templating spec
+* [JSONt](http://github.com/CamShaft/jsont), a json templating spec ([demo](http://camshaft.github.io/jsont))
