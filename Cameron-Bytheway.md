@@ -4,7 +4,7 @@
      <img src="https://0.gravatar.com/avatar/eb067fe1cd206831ee9e097e3dd1e703?s=420" />
     </td>
     <td valign="top">
-      <p></p>
+      <p>Cameron currently works as the CTO/Co-Founder at <a href="http://www.theflokk.com/">The Flokk</a> and as a Web Developer at <a href="http://www.octanner.com/">OC Tanner</a>. He enjoys programming in Erlang and JavaScript. His biggest passion is designing APIs that perform well and are fun and easy to consume.</p>
     </td>
     <td valign="top">
       <ul>
