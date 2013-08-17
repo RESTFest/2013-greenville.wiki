@@ -11,8 +11,9 @@ Erlend
 [twitter](http://twitter.com/hamnis) 
 [github](http://github.com/hamnis)
 
-Talk suggestion:
+## Talk suggestions:
 
-HTTP Patch, JSON Patch with Scala.
-
-Want to know how JSON PATCH works? Walkthrough of RFC-6902 and RFC-6901. With how they relate to HTTP PATCH in RFC-5789. Implementation done in Scala, with examples.
+* HTTP Patch, JSON Patch with Scala.
+* Experiences with building APIs with Collection+JSON
+** Event org. system
+** API for customer - Order System with multiple steps.
