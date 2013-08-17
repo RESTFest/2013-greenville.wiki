@@ -15,5 +15,5 @@ Erlend
 
 * HTTP Patch, JSON Patch with Scala.
 * Experiences with building APIs with Collection+JSON
-** Event org. system
-** API for customer - Order System with multiple steps.
+ * Event org. system
+ * API for customer - Order System with multiple steps.
