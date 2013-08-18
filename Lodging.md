@@ -18,13 +18,13 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
   <tbody>
     <tr>
       <td><a href="Mike-Amundsen">Mike Amundsen</a></td>
-      <td>(likely) Hyatt Regency Greenville</td>
+      <td>Hampton Inn Downtown Greenville</td>
       <td>2012-09-18 (Wed)</td>
       <td>2012-09-22 (Sun)</td>
     </tr>
     <tr>
       <td><a href="Erik-Mogensen">Erik Mogensen</a></td>
-      <td>(likely) Hyatt Regency Greenville</td>
+      <td>Hampton Inn Downtown Greenville</td>
       <td>2012-09-18 (Wed)</td>
       <td>2012-09-22 (Sun)</td>
     </tr>
