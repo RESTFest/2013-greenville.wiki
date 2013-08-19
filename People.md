@@ -18,3 +18,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Tom Brooke](Tom Brooke)
  1. [Devin Rader](Devin-Rader)
  1. [Luke Stokes](Luke Stokes)
+ 1. [Todd Fredrich](Todd Fredrich)
