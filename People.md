@@ -20,3 +20,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Luke Stokes](Luke Stokes)
  1. [Todd Fredrich](Todd Fredrich)
  1. [Rob Zazueta](Rob Zazueta)
+ 1. [Joel Clermont](Joel Clermont)
