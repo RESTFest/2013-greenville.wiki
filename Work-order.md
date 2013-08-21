@@ -23,7 +23,7 @@ A simple work order may look like this:
       },
 
       "start": "/work-orders/31789abc/take",
-      "progress": "/work-orders/31789abc/report-progress",
+      "status": "http://status-server.example.com/203009179793/status",
       "complete": "/work-orders/31789abc/completed",
       "fail": "/work-orders/31789abc/failed"
     }
@@ -38,13 +38,13 @@ The `type` and `input` attributes are all the worker needs to have in order to d
 
 ### The `type` attribute
 
-The MANDATORY type attribute describes the domain specific types of work.  Agents SHOULD use this information to figure out if they are supposed to even attempt carrying out the work shown.  The `type` attribute MUST be an absolute URI.
+This attribute is REQUIRED. The `type` attribute identifies the domain specific type of work that the work is about.  Agents SHOULD use this information to figure out if they are supposed to even attempt carrying out the work shown.  The `type` attribute MUST be an absolute URI.
 
 It is expected that a registry of types be maintained to increase interoperability between workers.
 
 ### The `input` attribute
 
-This optional attribute contains arbitrary information that is needed to carry out the work; this is an open-ended JSON structure, which is specific to the domain of the worker.
+This OPTIONAL attribute contains arbitrary information that is needed to carry out the work; this is an open-ended JSON structure, which is specific to the domain of the worker.
 
 The contents of the `input` will vary wildly depending on the `type` of work being described.  For a work order describing the need to _send a tweet_ the `input` might need to state the message of the tweet.  On the other hand, a work order describing that a certain sound should be played on the machine's internal speaker, probably has a URL for the sound.
 
@@ -56,25 +56,28 @@ These controls identify other resources that govern the work itself. Each of the
 
 ### The `start` control
 
-When this control is present, an agent SHOULD invoke it and await a successful response before work starts.  This control is added to work items where it is important that the same piece of work isn't worked on by two agents at the same time.  The server in question might achieve this by only responding successfully once; only one agent would "get" the work item.
+The `start` control is OPTIONAL.  When this control is present, an agent MUST invoke it and await a successful response before work starts.  This control is added to work items where it is important that the same piece of work isn't worked on by two agents at the same time.  The server in question might achieve this by only responding successfully once; only one agent would "get" the work item.
 
-    POST (something ....)
+    POST (something TBD)
     ...
     { "about" : "something about the agent perhaps, for logging purposes" }
 
 If the response is not successful, the agent MUST NOT start working on the work, and disregard the item.  In this case the agent should continue to find other work to do.
 
-For 5xx server errors, the client may of course retry at a later time, as specified in _HTTP_. For 4xx errors, the client should respond as appropriate.  In particular, a 409 CONFLICT typically indicates that the item is not available anymore, possibly because another agent has already started work.
+For 5xx server errors, the client may of course retry at a later time, as specified in _HTTP_. For 4xx errors, the client should respond as appropriate.  In particular, a 409 CONFLICT typically indicates that the item is not available anymore, possibly because another agent has already started work. The agent SHOULD ignore the work order and continue finding other work orders.
 
-### The `progress` control
+### The `status` control
 
-When this control is present, the agent MAY invoke it whenever it wants to report progress about the work.  Progress SHOULD be reported using a [Status document](https://github.com/tavis-software/Status/) `application/status+json` or `application/status+xml` document.
+The `status` control is OPTIONAL.  When this control is present, the agent MAY invoke it whenever it wants to report it's current progress about the work, or if it wants to know if the work should be cancelled.  The Status resource is a [Status document](https://github.com/tavis-software/Status/), typically a `application/status+json` or `application/status+xml` document.  Clients that wish to report on progress SHOULD retrieve their preferred status document, make changes as appropriate, and PUT it back.
 
-> TBD: it would be nice to include an estimate of how much time is left (in seconds):
+    GET /...
+    Accept: application/status+json
 
-> TBD: does this require the server to always accept both media types? Is this too restrictive?  how should the server indicate its preferred media type?  HAL, REL and Type to the rescue? Hmm...
+    { "status" : { ...
 
-    POST /...
+Then, to update the status, modify the status and PUT it back.
+
+    PUT /...
     Content-Type: application/status+json
 
     { "status" : {
@@ -84,30 +87,34 @@ When this control is present, the agent MAY invoke it whenever it wants to repor
       }
     } 
 
-The response from invoking this control is another document that describes the current state of the work order (see `cancel`, below), it is
+If the client is willing but unable to successfully report its status, it SHOULD NOT interrupt the actual work being performed, but continue to monitor the status document for cancellation requests (see below).
 
-For long running work (e.g. several minutes) the agent SHOULD report progress every few minutes to ensure that the origin server doesn't think that the agent has died.
+See `cancel`, below, to see the role of the status documents when it comes to server-initiated cancellation of work.
+
+For long running work (e.g. several minutes) the agent SHOULD either retrieve or report progress every few minutes to ensure that the origin server doesn't think that the agent has died.
 
 ### The `complete` control
 
-When the `complete` control is present, the agent MUST (SHOULD?) invoke it when work has been completed, optionally passing along with it the results of the work, if applicable.  Any media type goes; some agents want to provide results as a binary file (e.g. a JPEG image), others just some JSON data or plain text.
+The `complete` control is optional. When the `complete` control is present, the agent MUST invoke it when work has been completed, optionally passing along with it the results of the work, if applicable.  Any media type goes; some agents want to provide results as a binary file (e.g. a JPEG image), others just some JSON data or plain text.
 
     POST ...
     Content-Type: anything
 
-The format of the `complete` method is governed by the `type` of work.  Again, it is expected that the registry that describes the types of work will include information about the desired response (their media type)
+The format of the data passed when invoking the `complete` control is governed by the `type` of work.  It is expected that the registry that describes the types of work will include information about the desired response (their media type).
 
-A successful response indicates that the work has been handed off, and the agent can continue looking for work, typically by backing up a few paces.
+A successful response indicates that the result of the work has been handed off, and the agent can continue looking for more work.
 
 > TBD: If you POST to _/.../complete_ and get a 200 OK, isn't the agent really _obliged_ (per follow-your-nose) to process the response to continue to the next state?  Is it cheating to say that the agent should now "look for more work"?
 
 ### The `cancel` control
 
-Cancellation is what happens if the server decides that it no longer is interested in the completion of work.
+Cancellation is the process which starts when the server decides that it no longer is interested in the completion of work.  Perhaps it had two workers doing the same work, and one completed, now it can say to the other worker to stop.
 
 > Note: If the agent no longer wants to continue, use the `fail` control instead.
 
-Cancellation is something that happens in two phases.  Phase one happens as a response to the "progress" hypermedia control.  So to start things off, the agent needs to be reporting its progress. The response from the progress SHOULD be another Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the "state" to "error"
+Cancellation is something that happens in two phases.  Phase one happens as a response to a GET of the "progress" hypermedia control.  So to start things off, the agent needs to be requesting status. The response from the status SHOULD be a Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the "state" to "error"
+
+    GET /...status...
 
     200 OK
     Content-Type: application/status+json
@@ -119,15 +126,20 @@ Cancellation is something that happens in two phases.  Phase one happens as a re
 
 > TBD: Consider extending the "state" attribute of Status documents to include "cancelled".
 
-If the Status document does indicate an error, the Agent should
-- stop working on whatever it is doing, in a graceful manner.
-- if the `cancel` control is present, the agent SHOULD invoke it.
+If the Status document does indicate an error, the Agent SHOULD stop working on whatever it is doing, in a graceful manner as possible.  If the `cancel` control is present SHOULD also invoke it.
 
-The `cancel` control informs the origin server that the agent successfully cancelled the work.  If the agent is unable to cancel the work, it should ignore the desire to cancel the work and `complete` the work as normal.
+The `cancel` control informs the origin server that the agent successfully cancelled the work.  If the agent is unable to cancel the work and the work completes inevitably, it should ignore the desire to cancel the work and `complete` the work as normal.
 
 ### The `fail` control
 
-When the `fail` control is present, the agent SHOULD invoke it if it has started progress on a work item, but is unable to complete for whatever reason.  This control informs that the work could not be completed, and the agent is no longer working on this work.
+The `fail` control is OPTIONAL. When the `fail` control is present, the agent SHOULD invoke it if it has started progress on a work item, but is unable to complete for whatever reason.  This control informs that the work could not be completed, and the agent is no longer working on this work.
+
+    POST ...fail...
+    Content-Type: TBD
+
+    204 NO CONTENT
+
+After successfully invoking the `fail` control, the agent MAY continue with other work.
 
 ## Example interaction
 
@@ -183,7 +195,22 @@ With the successful handoff of the work, the agent can go back to the queue to g
 
 The work order types MUST be URLs that SHOULD provide documentation about its intended use, inputs and outputs and other non-functional requirements.
 
-## `http://mogsie.com/static/workflow/play-sound`
+> Note: These work order types are more for horsing around since they don't really describe real work; They are here to illustrate the format of the registry.
+
+## `http://mogsie.com/2013/workflow/colors`
+
+Changes the color of some something
+
+### Input
+* `color`: (required string) string identifying a CSS color (hex, rgb, name of color etc)
+* `fade` (optional number between 0 and 100) duration used to fade to the color in question
+* `duration` (optional number between 0 and 100) length of time to keep that color
+
+### Output
+
+none
+
+## `http://mogsie.com/2013/workflow/play-sound`
 
 Plays a sound on a machine's speakers.
 
