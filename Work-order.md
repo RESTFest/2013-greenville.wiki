@@ -112,7 +112,7 @@ Cancellation is the process which starts when the server decides that it no long
 
 > Note: If the agent no longer wants to continue, use the `fail` control instead.
 
-Cancellation is something that happens in two phases.  Phase one happens as a response to a GET of the "progress" hypermedia control.  So to start things off, the agent needs to be requesting status. The response from the status SHOULD be a Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the "state" to "error"
+Cancellation is something that happens in two phases.  Phase one happens as a response to a GET of the `status` hypermedia control.  So to start things off, the agent needs to be requesting status updates. The response from the status should be a Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the "state" to "error":
 
     GET /...status...
 
@@ -168,12 +168,12 @@ The agent finds the work order (using meta data in the collection), and selects 
       }
 
       "start": "/work-orders/su9fw/take",
-      "progress": "/work-orders/su9fw/progress",
+      "status": "/work-orders/su9fw/status",
       "complete": "/work-orders/su9fw/completed",
       "fail": "/work-orders/su9fw/failed"
     }
 
-The agent is now looking at a work order which we'll assume the agent knows how to handle.  In other words it knows how to compile some code according to nuget; it knows where to pull the source.  The media type describes what to do with the `start`, `progress` links, etc.
+The agent is now looking at a work order which we'll assume the agent knows how to handle.  In other words it knows how to compile some code according to nuget; it knows where to pull the source.  The media type describes what to do with the `start`, `status` links, etc.
 
 Since it contains the `start` hypermedia control, it is obliged to invoke it
 
