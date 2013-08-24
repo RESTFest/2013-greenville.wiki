@@ -1,5 +1,3 @@
-# Work order
-
 ## Abstract
 
 This document proposes a generic "Here is some work" document. It provides user agents with a clear way of identifying work, and what to do in order to complete the work, and what to do when work has completed.  It is intended to be consumed by client components that have been programmed to perform specific tasks.
@@ -9,6 +7,8 @@ This document proposes a generic "Here is some work" document. It provides user 
 In the context of workflow systems, there is a need for specialized workers (software programs) that perform a narrow task, like building some code, booting a server or sending an invoice.  In distributed workflow systems, these workers may be far apart, possibly under different jurisdictions, with no way of interacting.  A worker needs to be able to decide if the work solely based on a single interaction with the server, and then perform the work.  The media type `application/vnd.mogsie.work-order+json` aims to provide a simple format that allows servers and agents to gain a shared understanding that here is work that needs to be done.
 
 Using this media type it will be possible to construct machine agents (automotons) that, when they discover a `application/vnd.mogsie.work-order+json` document which conforms to the agent's requirements, will be able to perform their (narrow) work, and report back when they're done.
+
+Documents of this type are expected to be found in some sort of collection, such as a `collection+json` or an `atom+xml`, but that is outside the scope of this specification.
 
 ## Work Orders
 
@@ -66,7 +66,7 @@ If the response is not successful, the agent MUST NOT start working on the work,
 
 For 5xx server errors, the client may of course retry at a later time, as specified in _HTTP_. For 4xx errors, the client should respond as appropriate.  In particular, a 409 CONFLICT typically indicates that the item is not available anymore, possibly because another agent has already started work. The agent SHOULD ignore the work order and continue finding other work orders.
 
-If the response of invoking the `start` control is a work order, then the agent should continue using that work order instead of the work order it started on.  In particular, the response might contain additional hypermedia controls (such as `status` or `complete`) instead of providing them in the original document.
+If the response of invoking the `start` control is a work order, then the agent should continue using that work order instead of the work order it started on.  In particular, the response might contain additional hypermedia controls (such as `status` or `complete`) instead of providing them in the original document.  This is useful if the server does not wish to disclose certain URLs, like the `fail` or `complete` controls before an agent has started working on it, and then only to the agent that is working on it.
 
 ### The `status` control
 
