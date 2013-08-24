@@ -56,7 +56,7 @@ These controls identify other resources that govern the work itself. Each of the
 
 ### The `start` control
 
-The `start` control is OPTIONAL.  When this control is present, an agent MUST invoke it and await a successful response before work starts.  This control is added to work items where it is important that the same piece of work isn't worked on by two agents at the same time.  The server in question might achieve this by only responding successfully once; only one agent would "get" the work item.
+The presence of the `start` control is RECOMMENDED.  When this control is present, an agent MUST invoke it and await a successful response before work starts.  This control is present in work items where the server has deemed it important that the same work isn't done on by two agents at the same time.  The server in question might achieve this by only responding successfully once; only one agent would "get" the work item.
 
     POST (something TBD)
     ...
@@ -66,9 +66,11 @@ If the response is not successful, the agent MUST NOT start working on the work,
 
 For 5xx server errors, the client may of course retry at a later time, as specified in _HTTP_. For 4xx errors, the client should respond as appropriate.  In particular, a 409 CONFLICT typically indicates that the item is not available anymore, possibly because another agent has already started work. The agent SHOULD ignore the work order and continue finding other work orders.
 
+If the response of invoking the `start` control is a work order, then the agent should continue using that work order instead of the work order it started on.  In particular, the response might contain additional hypermedia controls (such as `status` or `complete`) instead of providing them in the original document.
+
 ### The `status` control
 
-The `status` control is OPTIONAL.  When this control is present, the agent MAY invoke it whenever it wants to report it's current progress about the work, or if it wants to know if the work should be cancelled.  The Status resource is a [Status document](https://github.com/tavis-software/Status/), typically a `application/status+json` or `application/status+xml` document.  Clients that wish to report on progress SHOULD retrieve their preferred status document, make changes as appropriate, and PUT it back.
+The presence of the `status` control is OPTIONAL.  When this control is present, the agent MAY invoke it whenever it wants to report it's current progress about the work, or if it wants to know if the work should be cancelled.  The Status resource is a [Status document](https://github.com/tavis-software/Status/), typically a `application/status+json` or `application/status+xml` document.  Clients that wish to report on progress SHOULD retrieve their preferred status document, make changes as appropriate, and PUT it back.
 
     GET /...
     Accept: application/status+json
@@ -95,7 +97,7 @@ For long running work (e.g. several minutes) the agent SHOULD either retrieve or
 
 ### The `complete` control
 
-The `complete` control is optional. When the `complete` control is present, the agent MUST invoke it when work has been completed, optionally passing along with it the results of the work, if applicable.  Any media type goes; some agents want to provide results as a binary file (e.g. a JPEG image), others just some JSON data or plain text.
+The `complete` control is RECOMMENDED. When the `complete` control is present, the agent MUST invoke it when work has been completed, optionally passing along with it the results of the work, if applicable.  Any media type goes; some agents want to provide results as a binary file (e.g. a JPEG image), others just some JSON data or plain text.
 
     POST ...
     Content-Type: anything
@@ -108,7 +110,7 @@ A successful response indicates that the result of the work has been handed off,
 
 ### The `cancel` control
 
-Cancellation is the process which starts when the server decides that it no longer is interested in the completion of work.  Perhaps it had two workers doing the same work, and one completed, now it can say to the other worker to stop.
+The presence of the `cancel` control is OPTIONAL.  Cancellation is the process which starts when the server decides that it no longer is interested in the completion of work.  Perhaps it had two workers doing the same work, and one completed, now it can say to the other worker to stop.
 
 > Note: If the agent no longer wants to continue, use the `fail` control instead.
 
