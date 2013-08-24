@@ -8,7 +8,7 @@ In the context of workflow systems, there is a need for specialized workers (sof
 
 Using this media type it will be possible to construct machine agents (automotons) that, when they discover a `application/vnd.mogsie.work-order+json` document which conforms to the agent's requirements, will be able to perform their (narrow) work, and report back when they're done.
 
-Documents of this type are expected to be found in some sort of collection, such as a `collection+json` or an `atom+xml`, but that is outside the scope of this specification.
+Documents of this type are expected to be found in some sort of collection, such as a `collection+json` or an `atom+xml`, but that is outside the scope of this specification.  Likewise the discovery of these collections is also outside the scope of this specification.
 
 ## Work Orders
 
