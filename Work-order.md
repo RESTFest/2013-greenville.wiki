@@ -114,7 +114,7 @@ The presence of the `cancel` control is OPTIONAL.  Cancellation is the process w
 
 > Note: If the agent no longer wants to continue, use the `fail` control instead.
 
-Cancellation is something that happens in two phases.  Phase one happens as a response to a GET of the `status` hypermedia control.  So to start things off, the agent needs to be requesting status updates. The response from the status should be a Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the "state" to "error":
+Cancellation is something that happens in two phases.  Phase one happens as a response to a GET of the `status` hypermedia control.  So to start things off, the agent needs to be requesting status updates. The response from the status should be a Status document.  The Status document may indicate that the server no longer wants the work to continue, by setting the =state= to =cancelled=:
 
     GET /...status...
 
@@ -122,13 +122,12 @@ Cancellation is something that happens in two phases.  Phase one happens as a re
     Content-Type: application/status+json
     
     { "status" : {
-        "state" : "error",
+        "state" : "cancelled",
+        ...
        }
     }
 
-> TBD: Consider extending the "state" attribute of Status documents to include "cancelled".
-
-If the Status document does indicate an error, the Agent SHOULD stop working on whatever it is doing, in a graceful manner as possible.  If the `cancel` control is present SHOULD also invoke it.
+If the Status document does indicate a cancellation, the Agent SHOULD stop working on whatever it is doing, in a graceful manner as possible.  If the `cancel` control is present SHOULD also invoke it.
 
 The `cancel` control informs the origin server that the agent successfully cancelled the work.  If the agent is unable to cancel the work and the work completes inevitably, it should ignore the desire to cancel the work and `complete` the work as normal.
 
