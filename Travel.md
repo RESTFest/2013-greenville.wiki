@@ -35,5 +35,12 @@ Add your travel plans here. You can use this page to co-ordinate rides from the 
      <td>Sunday, Sep-22</td>
      <td></td>
     </tr>
+    <tr>
+     <td>Michael Pratt</td>
+     <td>(Delta 432)</td>
+     <td>Wednesday, Sep-18</td>
+     <td>Sunday, Sep-22</td>
+     <td>Flying in at 10pm, renting a car</td>
+    </tr>
   </tbody>
 </table>
