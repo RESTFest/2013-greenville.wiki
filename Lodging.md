@@ -52,5 +52,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2012-09-19 (Thu)</td>
       <td>2012-09-21 (Sat)</td>
     </tr>
+    <tr>
+      <td><a href="Ryan J. McDonough">Ryan J. McDonough</a></td>
+      <td>The Westin Pointsett</td>
+      <td>2012-09-18 (Wed)</td>
+      <td>2012-09-22 (Sun)</td>
+    </tr>
   </tbody>
 </table>
