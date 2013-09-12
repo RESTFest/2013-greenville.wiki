@@ -26,7 +26,7 @@ Add your travel plans here. You can use this page to co-ordinate rides from the 
      <td>(Southwest flight 335)</td>
      <td>Wednesday, Sep-18 (flight arrives 9:40pm)</td>
      <td>Sunday, Sep-22 (flight leaves at 6:40am)</td>
-     <td>Staying at Hyatt (renting a car, let me know if you need a ride)</td>
+     <td>Staying at Hyatt</td>
     </tr>
     <tr>
      <td>Cameron Bytheway</td>
