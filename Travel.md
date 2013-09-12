@@ -42,5 +42,12 @@ Add your travel plans here. You can use this page to co-ordinate rides from the 
      <td>Sunday, Sep-22</td>
      <td>Flying in at 10pm, renting a car</td>
     </tr>
+    <tr>
+     <td>Eric Oestrich</td>
+     <td>(Southwest 3034 / 327)</td>
+     <td>Thursday, Sep-19</td>
+     <td>Sunday, Sep-22</td>
+     <td>Flying in at 10am, staying at the Hyatt</td>
+    </tr>
   </tbody>
 </table>
