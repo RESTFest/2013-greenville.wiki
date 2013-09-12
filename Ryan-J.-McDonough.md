@@ -42,11 +42,13 @@ Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In
     This is not intended to be <a href="http://www.infoq.com/news/2012/02/websockets-rest">WebSockets/SEE versus REST</a> discussion but rather an exploration of how the two might compliment one another. Think swapping out the HTTP POST callbacks in <a href="https://code.google.com/p/pubsubhubbub/">Pubsubhubbub</a> with somehting like STOMP over WebSockets or simply Server-Sent Events. 
     </p>
     <p>
-    There's still a few issues that I'm trying to work out such as:
+    There's still a few issues that I'm trying to work out or expand on such as:
     <uL>
     <li>Link relation types for an event stream. If you're using a WebSocket, how does one express the sub protocol (i.e. STOMP, XMPP, etc.) and/or message format coming over the connection? </li>
     <li>Similarly for Server-Sent Events, while the SEE event stream is it's own media type, the data element within the stream can be a nested media type such as JSON, XML, etc.. Having a means to indicate the nested type could be helpful</li>
-
+    <li>
+    Strategies for describing events or notifications
+    </li>
     </uL>
     </p>
 
