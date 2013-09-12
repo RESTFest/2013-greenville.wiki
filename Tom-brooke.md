@@ -1,4 +1,5 @@
 
+My talk will be an attempt to tie the ideas behind REST Into early computer History
 
 I am a self employed developer. I live in China Grove, North Carolina, just North of Charlotte. I am new to Rest so I mainly hope to learn a lot. I have been mainly working with Ruby and Rails and I have just started doing more with Node and Express. 
 
