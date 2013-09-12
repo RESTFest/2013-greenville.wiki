@@ -1,5 +1,5 @@
 **Friday Afternoon**
-
+[Tom Brooke] (Tom Brooke)
 **Saturday Morning**
 
 [Aaron Fleckenstein](Aaron Fleckenstein)
