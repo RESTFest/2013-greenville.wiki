@@ -1,0 +1,1 @@
+I have been working at Comcast for the last 7 years building websites and mobile apps. Currently, I am a Lead Cloud Services Engineer rolling out the new Cloud DVR. My main responsibility has been to improve the test coverage of the APIs we build. I use Python for my test scripts and practice Continuous testing and deployment through Anthill Pro. 
