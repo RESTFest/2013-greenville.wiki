@@ -24,9 +24,9 @@ Add your travel plans here. You can use this page to co-ordinate rides from the 
     <tr>
      <td>Joel Clermont</td>
      <td>(Southwest flight 335)</td>
-     <td>Wednesday, Sep-18</td>
-     <td>Sunday, Sep-22</td>
-     <td>Staying at Hyatt (I fly in at 9:40pm - If you are renting a car and I can hitch a ride, let me know. Otherwise, I'll book the Hyatt shuttle)</td>
+     <td>Wednesday, Sep-18 (flight arrives 9:40pm)</td>
+     <td>Sunday, Sep-22 (flight leaves at 6:40am)</td>
+     <td>Staying at Hyatt (renting a car, let me know if you need a ride)</td>
     </tr>
     <tr>
      <td>Cameron Bytheway</td>
