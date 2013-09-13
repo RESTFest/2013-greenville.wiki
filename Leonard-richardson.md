@@ -1,5 +1,4 @@
 
-
 <table>
   <tr>
     <td valign="top" width="20%">
@@ -27,7 +26,7 @@
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a>) 
+Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
     </td>
   </tr>
   <tr>
