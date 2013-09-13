@@ -17,6 +17,10 @@ _everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
     <td>
       <b><a href="HackDay">M2M Work Order Hypermedia</a></b> - 
       <a href="Erik-Mogensen">Erik Mogensen</a> <i></i></td>
+      <br />
+      <i>
+The hack day will center around a new media type designed for machine-to-machine interactions. The work order media type is pretty generic in nature, and falls under the domain of "workflow" or "job control". We will create robots that perform various tasks on behalf of the server that passes out work as it becomes available.
+      </i>
   </tr>
   <tr>
     <td></td>
@@ -95,6 +99,13 @@ Is this possible? Does it solve a real problem? Let's find out!
     <td>19:30-20:30</td>
     <td>Keynote <b>REST is Just the Beginning</b> - 
      <a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten">Brian Charlton</a></td>
+     <br />
+     <i>
+Deciding to build systems with REST isn't an endpoint. It isn't even really a goal. It is means to an end and a doorway to resource-oriented thinking. Hypermedia and Uniform Interfaces give us loosely-coupled and predictable systems but push the complexity of data integration to the client. The economic cost of integrating multiple sources remains high. Thin resource abstractions end at the HTTP boundary.
+<br />
+<br />
+What are some patterns that emerge from thinking in resources? How can we reduce the economic cost of integration? What would a resource-oriented computing environment look like? This talk will be a quick journey through some next level thinking about REST, the Semantic Web, Linked Data and a resource-oriented software platform.
+     </i>
   </tr>
   <tr>
     <td></td>
@@ -138,7 +149,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
   <tr>
     <td></td>
     <td>09:45-12:00</td>
-    <td><b>Morning FiveInFive Talks</b> - Speakers TBD (about 10)<br/>
+    <td><b>Morning FiveInFive Talks</b> - Speakers TBD (about 7)<br/>
        <ul>
           <!-- copy this line and fill in your people page & name -->
           <li><a href="#">[Your Name Goes Here]</a></li>
@@ -154,54 +165,39 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
     <td></td>
     <td>13:00 - 13:45</td>
     <td>
-        Featured Talk : <b>HATEOAS Your Cake and Eat It Too: Turning Complex Business Processes into an Easy-To-Use API</b> - 
-        <a href="https://github.com/RESTFest/2012-greenville/wiki/Matt-Bishop">Matt Bishop</a>
-    </td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>13:00-13:30</td>
-    <td>
-        Featured Talk : <b>Architecting for performance with devices & APIs</b> - 
-        <a href="https://github.com/RESTFest/2012-greenville/wiki/sramji">Sam Ramji</a>
+        Featured Talk : <b>TBD</b> - 
+        <a href="#">David Zuelke</a>
     </td>
   </tr>
   <tr> 
     <td></td>
-    <td>13:30-13:45</td>
+    <td>13:45-14:00</td>
     <td>Break</td>
   </tr>
   <tr>
     <td></td>
-    <td>13:45-15:00</td>
-    <td><b>Afternoon FiveInFive Talks</b> - Speakers TBD (about 10)<br/>
-      <ul>
-        <li><a href="https://github.com/RESTFest/2012-greenville/wiki/Kin%20Lane">Kin Lane</a></li>
-<li><a href="https://github.com/RESTFest/2012-greenville/wiki/Ryan%20McAllen">Ryan McAllen</a></li>
-<li>
-<b>Giving some backbone to hypermedia clients</b> - <a href="https://github.com/RESTFest/2012-greenville/wiki/Drew-Lau">Drewz Lau</a></li>
-<li><b>HIP: HTTP Identity Protocol</b> - <a href="http://github.com/RESTFest/2012-greenville/wiki/Benjamin+Young">Benjamin Young</a></li>
-<li><b>Making the commitment to Hypermedia APIs</b> - <a href="https://github.com/RESTFest/2012-greenville/wiki/John%20Connolly">John Connolly</a></li>
-</ul>
-</td>
+    <td>14:00-15:30</td>
+    <td><b>Afternoon FiveInFive Talks</b> - Speakers TBD (about 6)<br/>
+       <ul>
+          <!-- copy this line and fill in your people page & name -->
+          <li><a href="#">[Your Name Goes Here]</a></li>
+       </ul>
+    </td>
   </tr>
   <tr> 
     <td></td>
-    <td>15:00-15:15</td>
+    <td>15:30-15:45</td>
     <td>Break</td>
   </tr>
   <tr>
     <td></td>
-    <td>15:15-16:30</td>
-    <td><b>Afternoon FiveInFive Talks</b> - Speakers TBD (about 10)<br>
-<ul>
-<li><b>If OData is the solution, what is the problem?</b> - <a href="https://github.com/RESTFest/2012-greenville/wiki/Vlad%20Vinogradsky">Vlad Vinogradsky</a></li><br>
-<li><b>Make OData based API more palatable for your developers</b> - <a href="https://github.com/RESTFest/2012-greenville/wiki/Evgeny%20Popov">Evgeny Popov</a></li>
-<li><b>URI Templates</b> - Darrel Miller</li>
-          <li>ESI:Include and Linked Cache Invalidation - <a href="http://github.com/RESTFest/2012-greenville/wiki/KevBurnsJr">Kev Burns</a></li>
-
-</ul>
-</td>
+    <td>5:45-17:00</td>
+    <td><b>Afternoon FiveInFive Talks</b> - Speakers TBD (about 6)<br/>
+       <ul>
+          <!-- copy this line and fill in your people page & name -->
+          <li><a href="#">[Your Name Goes Here]</a></li>
+       </ul>
+    </td>
   </tr>
   <tr>
     <td></td>
@@ -211,6 +207,6 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
   <tr>
     <td></td>
     <td>19:00-????</td>
-    <td><b><a href="https://github.com/RESTFest/2012-greenville/wiki/Closing-Celebration">After Party</a></b> <i>Sponsored by github</i></td>
+    <td><b><a href="https://github.com/RESTFest/2012-greenville/wiki/Closing-Celebration">After Party</a></b> <i></i></td>
   </tr> 
 </table>
