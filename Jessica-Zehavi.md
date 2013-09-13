@@ -2,7 +2,7 @@
 
 ***
 
-I'm a Software Engineer at [Clockwork Active Media](http://www.clockwork.net), a digital/interactive agency based in Minneapolis, Minnesota. Programming has been my passion since high school - I started using Linux in 1995, taught myself C, and found hacking on MUDs was way more fun than playing. I've been doing LAMP stack development for over 10 years. At Clockwork I work on many different kinds of projects and in the past year I've written several REST APIs, including.
+I'm a Software Engineer at [Clockwork Active Media](http://www.clockwork.net), a digital/interactive agency based in Minneapolis, Minnesota. Programming has been my passion since high school - I started using Linux in 1995, taught myself C, and found hacking on MUDs was way more fun than playing. I've been doing LAMP stack development for over 10 years. At Clockwork I'm involved in many different kinds of projects and in the past year I've worked on several REST APIs, including.
 - A project tracking / data visualization application
 - Token-based authentication to support mobile app integration with our custom CMS 
 - Third-party reward program integration with our CMS
