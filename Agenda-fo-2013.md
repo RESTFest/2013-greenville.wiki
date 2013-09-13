@@ -1,6 +1,5 @@
-##Agenda for 2012##
 
-_everything is tenatative - <a href="twitter.com/mamund">@mamund</a>_
+_everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
 
 <table>
   <tr>
@@ -33,40 +32,27 @@ _everything is tenatative - <a href="twitter.com/mamund">@mamund</a>_
   </tr>
   <tr>
     <td><b>Fri</b></td>
-    <td>08:00-08:30</td>
-    <td>Welcome and Check-in</td>
+    <td>08:00-09:00</td>
+    <td>Welcome and Check-in - <i>cold breakfast foods, coffee, tea & juice</td>
   </tr>
   <tr>
     <td></td>
-    <td>08:30-10:00</td>
+    <td>09:00-12::00</td>
     <td>
-       Workshop : <b>7 Rs of Hypermedia</b> -
-       <a href="https://github.com/RESTFest/2012-greenville/wiki/Darrel-Miller">Darrel Miller</a> 
-    </td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>10:00-10:30</td>
-    <td>Break</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>10:30-12:00</td>
-    <td>
-       Workshop : <b>User stories and Acceptance Criteria for RESTful Services: RIP</b> -
-       <a href="https://github.com/RESTFest/2012-greenville/wiki/Pat-Cappelaere">Pat Cappelaere</a> 
+       StackDay/DemoDay<br />
+       Bring your tools, toys, and demos and show everyone what you're up to. 
     </td>
   </tr>
   <tr>
     <td></td>
     <td>12:00-13:00</td>
-    <td>Lunch - Henry's BBQ / Mellow Mushroom</td>
+    <td>Lunch - <i>TBD</i></td>
   </tr>
   <tr>
     <td></td>
     <td>13:00-13:30</td>
     <td>
-       Featured Talk : <b>REST-like Wisdom from Celebrity Internet Memes</b> -
+       Featured Talk : <b>Describing the Possible with ALPS</b> -
        <a href="https://github.com/RESTFest/2012-greenville/wiki/Mike-Amundsen">Mike Amundsen</a> 
     </td>
   </tr>
@@ -74,23 +60,11 @@ _everything is tenatative - <a href="twitter.com/mamund">@mamund</a>_
     <td></td>
     <td>13:30-16:30</td>
     <td>
-       <b>Five-In-Five Talks</b> - Speakers TBD (about 20)<br />
+       <b>Five-In-Five Talks</b> - Speakers TBD (about 15)<br />
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
        <ul>
-          <li><a href="http://github.com/RESTFest/2012-greenville/wiki/Eric-Oestrich">Eric Oestrich</a></li>
-          <li><a href="http://github.com/RESTFest/2012-greenville/wiki/Joel-Clermont">Joel Clermont</a></li>
-          <li><b>Adding Behavior to APIs</b> - <a href="https://github.com/RESTFest/2012-greenville/wiki/Kevin-Swiber">Kevin Swiber</a></li>
-          <li><b><a href="https://docs.google.com/presentation/d/1tt_LgEtLL3ZYfeKLMgcCoZ-4OzScOVKBIeinsuRdKIQ/edit">Managing Your Twittersphere</a></b> - <a href="http://github.com/RESTFest/2012-greenville/wiki/Dan-Abend">Dan Abend</a></li>
-          <li><b>Love APIs? - Servosity is Hiring</b> - <a href="http://www.servosity.com/about-us">Damien Stevens - Servosity</a></li>
-          <li>How API saved my company <a href="http://github.com/RESTFest/2012-greenville/wiki/AddyKapur">Addy Kapur</a></li>
-          <li>Changing State - <a href="https://github.com/RESTFest/2012-greenville/wiki/Ben-Longden">Ben Longden</a></li>
-          <li>Wrestling with REST/Hypermedia - <a href="https://github.com/RESTFest/2012-greenville/wiki/phil-harvey">Phil Harvey</a></li>
-          <li>Designing API's<a href="https://github.com/RESTFest/2012-greenville/wiki/Steven-Suing">Steven Suing</a></li>
-          <li>Difficulties in learning REST - <a href="https://github.com/RESTFest/2012-greenville/wiki/Luke%20Stokes">Luke Stokes</a></li>
-<li>Jag Padala - using REST with mobile</li>
-          <li>Just Getting Started, <a href="https://github.com/RESTFest/2012-greenville/wiki/Ryan-Szrama">Ryan Szrama</a></li>
-          <li>Diagnostics - <a href="http://github.com/RESTFest/2012-greenville/wiki/KevBurnsJr">Kev Burns</a> Slides: <a href="http://55.hky.me">http://55.hky.me</a></li>
-
+          <!-- copy this line and fill in your people page & name -->
+          <li><a href="#">[Your Name Goes Here]</a></li>
        </ul>
     </td>
   </tr>
@@ -98,7 +72,7 @@ _everything is tenatative - <a href="twitter.com/mamund">@mamund</a>_
     <td></td>
     <td>16:30-18:30</td>
     <td>
-       Dinner Break - Irashai Sushi
+       Dinner Break - <i>TBD</i>
     </td>
   </tr>
   <tr>
