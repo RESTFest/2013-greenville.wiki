@@ -28,3 +28,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Amit Easow](Amit Easow)
  1. [Eric Anderson](Eric Anderson)
  1. [Jessica Zehavi](Jessica Zehavi)
+ 1. [Jason Rudolph](Jason Rudolph)
