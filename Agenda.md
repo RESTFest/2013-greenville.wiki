@@ -26,7 +26,7 @@ The hack day will center around a new media type designed for machine-to-machine
   <tr>
     <td></td>
     <td>19:00-????</td>
-    <td><b>Social Night</b> <i></i>
+    <td><b>Github Drink Up</b> <i>at Liberty Tap Room</i>
     </td>
   </tr>
   <tr>
