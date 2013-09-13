@@ -1,4 +1,3 @@
-
 _everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
 
 <table>
@@ -88,8 +87,8 @@ _everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
   <tr>
     <td></td>
     <td>19:30-20:30</td>
-    <td>Keynote <b>Linking Data and Actions on the Web</b> - 
-     <a href="https://github.com/RESTFest/2012-greenville/wiki/Stuart-Charlton">Stu Charlton</a></td>
+    <td>Keynote <b>REST is Just the Beginning</b> - 
+     <a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten">Brian Charlton</a></td>
   </tr>
   <tr>
     <td></td>
@@ -115,48 +114,39 @@ _everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
   </tr>
   <tr>
     <td></td>
-    <td>08:30-09:00</td>
+    <td>08:30-09:30</td>
     <td>
-        Featured Talk : <b>How to Follow Instructions</b> - 
-        <a href="https://github.com/RESTFest/2012-greenville/wiki/leonardr">Leonard Richardson</a>
+        Featured Talk : <b>LCODC$SSU and the coming automated Web</b> - 
+        <a href="https://github.com/RESTFest/2013-greenville/wiki/Leonard%20Richardson">Leonard Richardson</a>
+        <br />
+        <i>
+If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the end of excitement on the World Wide Web, you won't believe what the future has in store! Leonard Richardson is the outspoken CTO of Outerweb, one of Fast Company's "20 Startups That Might Survive The Year 2000." In this whirlwind talk, he will use the humble origin of the World Wide Web as a window into the future, mixing historical fact with the latest research out of the University of California at Irvine. You'll see what the Web might look like in 2010--and the pitfalls that stand in our way.
+        </i>
     </td>
   </tr>
   <tr>
     <td></td>
-    <td>09:00-09:30</td>
-    <td>
-        Featured Talk : <b>RESTful Patterns for [OGC] Enterprise Services</b> - 
-        <a href="https://github.com/RESTFest/2012-greenville/wiki/Pat-Cappelaere">Pat Cappelaere</a>
-    </td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>09:00-09:15</td>
+    <td>09:30-09:45</td>
     <td>Break</td>
   </tr>
   <tr>
     <td></td>
-    <td>09:15-11:30</td>
-    <td><b>Morning FiveInFive Talks</b> - Speakers TBD (about 15)<br/>
-      <ul>
-        <li><a href="https://github.com/RESTFest/2012-greenville/wiki/Ronnie-Mitra">Ronnie Mitra</a></li>
-        <li><a href="https://github.com/RESTFest/2012-greenville/wiki/Carol-Nichols">Carol Nichols</a></li>
-          <li><a href="http://github.com/RESTFest/2012-greenville/wiki/Keith-Casey">Keith Casey</a></li>
-          <li><a href="http://github.com/RESTFest/2012-greenville/wiki/Larry%20Staton%20Jr.">Larry Staton Jr.</a></li>
-      <li><a href="https://github.com/RESTFest/2012-greenville/wiki/Eric-Girard">Eric Girard</a></li>
-      <li><a href="https://github.com/RESTFest/2012-greenville/wiki/Juozas%20"Joe"%20Kaziukėnas">Juozas "Joe" Kaziukėnas</a></li>
-          <li><a href="http://github.com/RESTFest/2012-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></li>
-      </ul>
+    <td>09:45-12:00</td>
+    <td><b>Morning FiveInFive Talks</b> - Speakers TBD (about 10)<br/>
+       <ul>
+          <!-- copy this line and fill in your people page & name -->
+          <li><a href="#">[Your Name Goes Here]</a></li>
+       </ul>
     </td>
   </tr>
   <tr>
     <td></td>
-    <td>11:30-12:30</td>
-    <td>Lunch - Empanads</td>
+    <td>12:00-13:00</td>
+    <td>Lunch - <i>TBD</i></td>
   </tr>
   <tr>
     <td></td>
-    <td>12:30-13:00</td>
+    <td>13:00 - 13:45</td>
     <td>
         Featured Talk : <b>HATEOAS Your Cake and Eat It Too: Turning Complex Business Processes into an Easy-To-Use API</b> - 
         <a href="https://github.com/RESTFest/2012-greenville/wiki/Matt-Bishop">Matt Bishop</a>
