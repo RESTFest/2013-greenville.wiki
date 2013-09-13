@@ -61,7 +61,7 @@ The hack day will center around a new media type designed for machine-to-machine
        <br />
        <i>
 This talk covers the Application-Level Profile Semantics or ALPS (2013) IDL format. ALPS is designed to describe problem domains in ways that allow both client and server to "understand" and "code-for" all the possible transitions and data elements without having to constrain a server to a single workflow or implementation. ALPS is both protocol- and media type-agnostic; you can use the same IDL document to implement the solution using HTML for HTTP and Siren for WS. Servers are free to create their own solutions within the problem domain with a high degree of confidence and any client that also understands the same ALPS description will be able to successfully interact with that server - even if they have never "met" each other before.
-<br />
+<br /><br />
 Is this possible? Does it solve a real problem? Let's find out!
        </i>
     </td>
@@ -99,7 +99,7 @@ Is this possible? Does it solve a real problem? Let's find out!
     <td></td>
     <td>19:30-20:30</td>
     <td>Keynote <b>REST is Just the Beginning</b> - 
-     <a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten">Brian Charlton</a>
+     <a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten">Brian Sletten</a>
      <br />
      <i>
 Deciding to build systems with REST isn't an endpoint. It isn't even really a goal. It is means to an end and a doorway to resource-oriented thinking. Hypermedia and Uniform Interfaces give us loosely-coupled and predictable systems but push the complexity of data integration to the client. The economic cost of integrating multiple sources remains high. Thin resource abstractions end at the HTTP boundary.
