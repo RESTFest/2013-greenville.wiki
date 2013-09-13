@@ -16,11 +16,12 @@ _everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
     <td></td>
     <td>
       <b><a href="HackDay">M2M Work Order Hypermedia</a></b> - 
-      <a href="Erik-Mogensen">Erik Mogensen</a> <i></i></td>
+      <a href="Erik-Mogensen">Erik Mogensen</a> <i></i>
       <br />
       <i>
 The hack day will center around a new media type designed for machine-to-machine interactions. The work order media type is pretty generic in nature, and falls under the domain of "workflow" or "job control". We will create robots that perform various tasks on behalf of the server that passes out work as it becomes available.
       </i>
+    </td>
   </tr>
   <tr>
     <td></td>
@@ -98,7 +99,7 @@ Is this possible? Does it solve a real problem? Let's find out!
     <td></td>
     <td>19:30-20:30</td>
     <td>Keynote <b>REST is Just the Beginning</b> - 
-     <a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten">Brian Charlton</a></td>
+     <a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten">Brian Charlton</a>
      <br />
      <i>
 Deciding to build systems with REST isn't an endpoint. It isn't even really a goal. It is means to an end and a doorway to resource-oriented thinking. Hypermedia and Uniform Interfaces give us loosely-coupled and predictable systems but push the complexity of data integration to the client. The economic cost of integrating multiple sources remains high. Thin resource abstractions end at the HTTP boundary.
@@ -106,6 +107,7 @@ Deciding to build systems with REST isn't an endpoint. It isn't even really a go
 <br />
 What are some patterns that emerge from thinking in resources? How can we reduce the economic cost of integration? What would a resource-oriented computing environment look like? This talk will be a quick journey through some next level thinking about REST, the Semantic Web, Linked Data and a resource-oriented software platform.
      </i>
+    </td>
   </tr>
   <tr>
     <td></td>
