@@ -27,3 +27,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Ryan J. McDonough](Ryan J. McDonough)
  1. [Amit Easow](Amit Easow)
  1. [Eric Anderson](Eric Anderson)
+ 1. [Jessica Zehavi](Jessica Zehavi)
