@@ -6,7 +6,7 @@
     <td valign="top">
     <p>
     I'm an Enterprise Application Architect for a Boston-based financial firm. I work primarily in Java and
-    I've written a URI Template library for Java, <a href="http://damnhandy.github.io/Handy-URI-Templates/">Handy URI Templates</a> and had been involed with the first version of <a href="www.jboss.org/resteasy">JBoss RESTEasy</a> and <a href="http://jax-rs-spec.java.net/">JAX-RS</a>. I'm currently exploring the use of <a href="http://json-ld.org/">JSON-LD</a> and <a href="http://json-schema.org/latest/json-schema-hypermedia.html">JSON Hyper Schema</a> for a few internal API projects. 
+    I've written a URI Template library for Java, <a href="http://damnhandy.github.io/Handy-URI-Templates/">Handy URI Templates</a> and had been involed with the first version of <a href="www.jboss.org/resteasy">JBoss RESTEasy</a> and <a href="http://jax-rs-spec.java.net/">JAX-RS</a>. I'm currently exploring the use of <a href="http://json-ld.org/">JSON-LD</a> and <a href="http://json-schema.org/latest/json-schema-hypermedia.html">JSON Hyper Schema</a> for a few of my current projects. 
     </p>
     </td>
     <td valign="top">
