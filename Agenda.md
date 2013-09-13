@@ -1,4 +1,4 @@
-_everything is tentative - <a href="twitter.com/mamund">@mamund</a>_
+_everything is tentative - <a href="http://twitter.com/mamund">@mamund</a>_
 
 <table>
   <tr>
