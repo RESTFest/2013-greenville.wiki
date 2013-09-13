@@ -11,5 +11,5 @@ I also helped get our local [CoderDojo](http://www.coderdojotc.com) up and runni
 
 This will be my first REST Fest and I'm very excited to come and learn from everyone!
 
-
+![Minecraft!](http://jessica.io/_/minecraft_jessica.jpg)
 
