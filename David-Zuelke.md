@@ -1,1 +1,5 @@
 David currently works as CTO at Kiveda, a Berlin, Germany based e-commerce platform selling kitchens online (yes). He has been developing applications on the web since long before the turn of the millennium and regularly speaks at conferences around the world about things he likes or gets to work on, such as systems architecture, REST & HTTP, Hadoop & Big Data, CouchDB and Web development (using PHP or other means).
+
+## Smart Hypermedia Clients
+
+The better designed a media type, the easier it becomes for a client library to provide easy access to resources and links. The more generic a media type, the harder it is to figure out what is going on, but one has to start somewhere. This talk starts out assuming an ideal scenario, drafts up some ideas on how a cleverly designed client library can make an API consumer's life easier, and will then (depending on the mood of speaker and audience alike) transition either into a rant about generic media types or a more detailed discussion about real life trade-offs.
