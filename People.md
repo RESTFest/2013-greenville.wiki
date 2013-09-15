@@ -30,3 +30,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Jessica Zehavi](Jessica Zehavi)
  1. [Jason Rudolph](Jason Rudolph)
  1. [Forrest Galloway](Forrest Galloway)
+ 1. [David Zuelke](David Zuelke)
+ 1. [Noah Fontes](Noah Fontes)
