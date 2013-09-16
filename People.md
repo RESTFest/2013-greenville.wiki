@@ -34,3 +34,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Noah Fontes](Noah Fontes)
  1. [Adam Kliment](Adam Kliment)
  1. [Zdenek Nemec](Zdenek Nemec)
+ 1. [Mark Foster](Mark Foster)
