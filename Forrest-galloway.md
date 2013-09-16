@@ -2,7 +2,7 @@ Software developer at Vanderbilt University Medical Center currently focusing on
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Decision support modules</th>
+    <th valign="top" align="left">Healthcare focused HTML5 decision support modules with REST API.</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
