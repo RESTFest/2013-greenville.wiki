@@ -35,3 +35,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Adam Kliment](Adam Kliment)
  1. [Zdenek Nemec](Zdenek Nemec)
  1. [Mark Foster](Mark Foster)
+ 1. [Ryan Leckey](Ryan Leckey)
+ 1. [Ken Anderson](Ken Anderson)
