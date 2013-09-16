@@ -37,3 +37,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Mark Foster](Mark Foster)
  1. [Ryan Leckey](Ryan Leckey)
  1. [Ken Anderson](Ken Anderson)
+ 1. [Jon Gross](Jon Gross)
