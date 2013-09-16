@@ -2,7 +2,7 @@ Software developer at Vanderbilt University Medical Center currently focusing on
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Can REST & HTML5 improve your health?</th>
+    <th valign="top" align="left">Is REST (& HTML5) good for your health?</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -10,9 +10,11 @@ Software developer at Vanderbilt University Medical Center currently focusing on
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top"> <!--
-    <p>With advances in Evidence-based medicine (EBM) the amount of knowledge needed to provide consistent healthcare has progressed beyond human cognitive capacities.</p>
-    <p>I hope to use a HTML5 and REST to improve development of decision support modules that allow for interoperability for existing healthcare apps. Inspired by chapter 4 of Mike Amundsen's book</p> -->
+    <td valign="top"> 
+    <p>With advances in Evidence-based medicine (EBM) the amount of knowledge needed to provide consistent healthcare has progressed beyond human cognitive capacities. In addition, healthcare software is struggling to keep up with and implement the findings EBM.</p>
+<!--
+    <p>I hope to use a HTML5 and REST to improve development of decision support modules that allow for interoperability for existing healthcare apps. Inspired by chapter 4 of Mike Amundsen's book</p>
+-->
 </td>
   </tr>
   <tr>
