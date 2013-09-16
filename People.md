@@ -32,3 +32,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Forrest Galloway](Forrest Galloway)
  1. [David Zuelke](David Zuelke)
  1. [Noah Fontes](Noah Fontes)
+ 1. [Adam Kliment](Adam Kliment)
+ 1. [Zdenek Nemec](Zdenek Nemec)
