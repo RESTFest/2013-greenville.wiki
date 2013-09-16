@@ -11,10 +11,8 @@ Software developer at Vanderbilt University Medical Center currently focusing on
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top"> 
-    <p>With advances in Evidence-based medicine (EBM) the amount of knowledge needed to provide consistent healthcare has progressed beyond human cognitive capacities. In addition, healthcare software is struggling to keep up with and implement the findings EBM.</p>
-<!--
-    <p>I hope to use a HTML5 and REST to improve development of decision support modules that allow for interoperability for existing healthcare apps. Inspired by chapter 4 of Mike Amundsen's book</p>
--->
+    <p>With advances in Evidence-based medicine (EBM) the amount of knowledge needed to provide consistent healthcare has progressed beyond human cognitive capacities. In addition, healthcare software is struggling to keep up with and implement the findings EBM. While HL7 does offer a method to exchange data through messages, many times those messages are arbitrary in design and inconsistent in implementation, which impedes interoperability between end points.</p>
+
 </td>
   </tr>
   <tr>
