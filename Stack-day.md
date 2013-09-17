@@ -3,3 +3,5 @@
 [Jessica Zehavi](Jessica Zehavi) - Demo of project tracking / visualization application
 
 [Erlend Hamnaberg](Erlend Hamnaberg) - Diverse libraries and tools.
+
+[Todd Fredrich](Todd Fredrich) - [RestExpress](https://github.com/RestExpress/RestExpress) and supporting tools and plugins.
