@@ -4,9 +4,10 @@ Todd is an API Architect at Pearson eCollege in Denver, Colorado. He is the auth
 
 Lately, Todd has been messing around with JSON-LD, HAL, and Cassandra.
 
-[@tfredrich](https://twitter.com/tfredrich)
-
-[LinkedIn Profile](http://www.linkedin.com/in/toddfredrich)
+**Points of Contact:**
+* [@tfredrich](https://twitter.com/tfredrich)
+* [LinkedIn Profile](http://www.linkedin.com/in/toddfredrich)
+* [Todd's Blog](http://www.toddfredrich.com)
 
 # Proposed Talk(s):
 ## Versioning as Late as Possible via Content-Type
@@ -14,3 +15,6 @@ Lately, Todd has been messing around with JSON-LD, HAL, and Cassandra.
 
 ## Rapid REST with RestExpress
 **Synopsis:** Quick overview of RestExpress, a lightweight, high-scale REST framework in Java. What it is, why it's needed, how it works.
+
+## Why Mobile Hates Hypermedia
+**Synopsis:** Mobile app developers apparently have no interest in, or actually dislike hypermedia content in JSON payloads. "Really?" you say... here's why and what to do about it.
