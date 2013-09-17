@@ -74,7 +74,7 @@ Is this possible? Does it solve a real problem? Let's find out!
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
        <ul>
           <!-- copy this line and fill in your people page & name -->
-          <li>Working with REST in WordPress [Doug Cone](Doug Cone)</li>
+          <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
           <li><a href="#">[Your Name Goes Here]</a></li>
        </ul>
     </td>
