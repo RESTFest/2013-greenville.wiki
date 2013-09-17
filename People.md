@@ -38,5 +38,5 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. ~~[Ted M. Young](Ted-M.-Young)~~ Won't be able to make it. :(
  1. [Todd Fredrich](Todd Fredrich)
  1. [Tom Brooke](Tom Brooke)
- 1. [Zdenek Nemec](Zdenek Nemec)
+ 1. [Zdenek Nemec](Zdenek Nemec (Z\))
  1. [Doug Cone](Doug Cone)
