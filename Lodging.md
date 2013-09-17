@@ -64,6 +64,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2012-09-18 (Wed)</td>
       <td>2012-09-22 (Sun)</td>
     </tr>
-
+    <tr>
+      <td><a href="Todd Fredrich">Todd Fredrich</a></td>
+      <td>Hyatt Regency Greenville</td>
+      <td>2012-09-18 (Wed)</td>
+      <td>2012-09-22 (Sun)</td>
+    </tr>
   </tbody>
 </table>
