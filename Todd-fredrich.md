@@ -1,8 +1,11 @@
-![Todd Fredrich](http://toddfredrich.com/wp-content/uploads/2008/02/ToddFredrich-small.jpg) Todd is an API Architect at Pearson eCollege in Denver, Colorado. He is the author of [RestExpress](https://github.com/RestExpress/RestExpress/wiki), a lightweight, scalable REST framework for Java (and MongoDB), which powers many of Pearson's heavily-used APIs, such as Authentication, Authorization, Identity Management, etc. He also runs a tutorial site, [REST API Tutorial](http://www.restapitutorial.com).
+![Todd Fredrich](http://toddfredrich.com/wp-content/uploads/2008/02/ToddFredrich-small.jpg)
+
+Todd is an API Architect at Pearson eCollege in Denver, Colorado. He is the author of [RestExpress](https://github.com/RestExpress/RestExpress/wiki), a lightweight, scalable REST framework for Java (and MongoDB), which powers many of Pearson's heavily-used APIs, such as Authentication, Authorization, Identity Management, etc. He also runs a tutorial site, [REST API Tutorial](http://www.restapitutorial.com).
 
 Lately, Todd has been messing around with JSON-LD, HAL, and Cassandra.
 
 [@tfredrich](https://twitter.com/tfredrich)
+
 [LinkedIn Profile](http://www.linkedin.com/in/toddfredrich)
 
 # Proposed Talk(s):
