@@ -9,7 +9,7 @@ Lately, Todd has been messing around with JSON-LD, HAL, and Cassandra.
 * [LinkedIn Profile](http://www.linkedin.com/in/toddfredrich)
 * [Todd's Blog](http://www.toddfredrich.com)
 
-# Proposed Talk(s):
+# Proposed Talk(s)
 ## Versioning as Late as Possible via Content-Type
 **Synopsis:** Historically, we've done versioning as early as possible via a version number in the URL. Now, due to several factors, we're versioning later, if at all, via the Content-Type header.  Here's how...
 
