@@ -32,6 +32,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Michael Pratt](Michael-Pratt)
  1. [Mike Amundsen](Mike-Amundsen)
  1. [Noah Fontes](Noah Fontes)
+ 1. [Phil Harvey](Phil Harvey)
  1. [Rob Zazueta](Rob Zazueta)
  1. [Ryan J. McDonough](Ryan J. McDonough)
  1. [Ryan Leckey](Ryan Leckey)
