@@ -1,6 +1,6 @@
 Add your travel plans here. You can use this page to co-ordinate rides from the airport(s), too.
 
-*Note: The Hyatt Regency offers a [complimentary shuttle service](http://greenville.hyatt.com/hyatt/hotels-greenville/services/transportation/index.jsp) from and to GSP airport.*
+*Note: The Hyatt Regency offers a [complimentary shuttle service](http://greenville.hyatt.com/hyatt/hotels-greenville/services/transportation/index.jsp) from and to GSP airport. The Westin Poinset offers a shuttle as well.*
 
 
 <table>
