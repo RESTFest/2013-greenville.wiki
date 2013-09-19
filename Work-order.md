@@ -370,3 +370,7 @@ Receiving robot will speak the message out loud. If `preferred_voice` is availab
 * `text`: (required) The text to speak
 * `preferred_voice`: (optional) The preferred voice
 * `preferred_lang`: (optional) The preferred language
+
+### Output
+
+None
