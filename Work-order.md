@@ -97,12 +97,12 @@ For long running work (e.g. several minutes) the agent SHOULD either retrieve or
 
 ### The `complete` control
 
-The `complete` control is RECOMMENDED. When the `complete` control is present, the agent MUST invoke it when work has been completed, optionally passing along with it the results of the work, if applicable.  Any media type goes; some agents want to provide results as a binary file (e.g. a JPEG image), others just some JSON data or plain text.
+The `complete` control is RECOMMENDED. When the `complete` control is present, the agent MUST invoke it when work has been completed, with the POST method, optionally passing along with it the results of the work, if applicable.  The request entity SHOULD have the content type `application/x-www-form-urlencoded`, and SHOULD have the name/value pairs as outlined in the work item.
 
     POST ...
-    Content-Type: anything
+    Content-Type: application/x-www-form-urlencoded
 
-The format of the data passed when invoking the `complete` control is governed by the `type` of work.  It is expected that the registry that describes the types of work will include information about the desired response (their media type).
+The format of the data passed when invoking the `complete` control is governed by the `type` of work.  It is expected that the registry that describes the types of work will include information about the desired response (their names and values).
 
 A successful response indicates that the result of the work has been handed off, and the agent can continue looking for more work.
 
@@ -222,3 +222,15 @@ Plays a sound on a machine's speakers.
 ### Output
 
 none
+
+## `http://mogsie.com/2013/workflow/simple-input`
+
+Requests some textual input, typically from a user.  Mainly for demonstration purposes, especially the color changing aspect of this "work".
+
+### Input
+* `title`: (required string) Text indicating tersely what the requested input will be used for.
+* `text`: (optional string) Additional information needed by the worker when getting textual input.
+* `color`: (optional string) A CSS color which should influence something colorful to the user.
+
+### Output
+* `text`: (required string) The new piece of text provided by the user.
