@@ -293,6 +293,7 @@ Brew a coffee
 
 ### Output
 * 'coffee' a coffee string composed of the above
+    * e.g. `small mocha 2oz of half and half 1 cube of sugar`
 
 ### Example WO
     { 
