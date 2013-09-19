@@ -295,14 +295,14 @@ Brew a coffee
 * 'coffee' a coffee string composed of the above
 
 ### Example WO
-`{ 
-    'type': 'restfest-coffee',
-    'input': {
-        'drink-type' : 'mocha',
-        'size': 'small',
-        'addons' : [ 
-            { 'type' : 'half and half', 'amount' : '2oz' },
-            { 'type' : 'sugar',         'amount' : '1 cube' }
-        ]   
-    }   
-}`
+  { 
+      'type': 'restfest-coffee',
+      'input': {
+          'drink-type' : 'mocha',
+          'size': 'small',
+          'addons' : [ 
+              { 'type' : 'half and half', 'amount' : '2oz' },
+              { 'type' : 'sugar',         'amount' : '1 cube' }
+          ]   
+      }   
+  }
