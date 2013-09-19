@@ -380,10 +380,9 @@ None
 Given and input URL and a storage URL will download a video in any format and convert it to H.264/AAC (i.e. HTML5 video) and POST it to the storage URL. The storage URL can be any URL (pre-signed S3, etc.)
 
 ### Input
-* `source_url`: The original video
-* `destination_url`: The converted HTML5 friendly video
+* `source_url`: The original video (https://dl.dropboxusercontent.com/s/9a62mgx3c6n7q0a/TeasingCat.MPG?token_hash=AAHzCQWBC4LSkuV-Vack03I92wDhuC_0rl2dVDYtbCPlJQ&dl=1)
+* `destination_url`: The converted HTML5 friendly video (http://requestb.in/1c80lli1)
 
 ### Output
 
 None
-
