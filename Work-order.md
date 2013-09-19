@@ -334,3 +334,18 @@ Given a bit of text will translate from one language to another.
 The translated text is the body of the POST on the `complete`
 
 None
+
+## `http://mogsie.com/2013/workflow/tweetreader`
+
+Given a bit of text will translate from one language to another.
+
+### Input
+* `handle`: the twitter user's username
+* `start`: the begin date of the date range to search on
+* `end`: the begin date of the date range to search on
+
+### Output
+
+Audio of each tweet between the date range
+
+None
