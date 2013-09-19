@@ -246,3 +246,15 @@ Converts text to speech and plays on your speaker
 ### Output
 
 none
+
+## `http://mogsie.com/2013/workflow/math-test`
+
+Generate a math problem
+
+### Input
+* `difficulty`: (required number 1 to 5 inclusive)
+
+### Output
+
+* `problem`: (required string) A human readable representation of the text problem.
+* `solution`: (required string) The expected answer.
