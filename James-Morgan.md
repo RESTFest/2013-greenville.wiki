@@ -8,4 +8,12 @@
       </p>
     </td>
   <tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <ul>
+        <li><a href="http://twitter.com/jmrgn">twitter.com/jmrgn</a></li>
+        <li><a href="http://github.com/jmrgn">github.com/jmrgn</a></li>
+      </ul>
+    </td>
+</tr>
 </table>
