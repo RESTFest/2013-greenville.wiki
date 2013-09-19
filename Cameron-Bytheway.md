@@ -16,9 +16,8 @@
   <tr>
 </table>
 
-### Possible Talks (not sure yet)
-* Lessons learned building [The Flokk](http://www.theflokk.com)
-* [Hyper](https://github.com/timshadel/hyper), a simple hypermedia format
-* Using SPDY with hypermedia APIs for maximum performance and caching
-* Real-time Hypermedia APIs
-* [JSONt](http://github.com/CamShaft/jsont), a json templating spec ([demo](http://camshaft.github.io/jsont))
+### Proposed Talk
+
+#### The Art of Trade-offs (Choices made while building [The Flokk](https://www.theflokk.com))
+
+We are all in the business of making choices. Every decision made comes with a trade-off; whether it's the media type, the architecture, or the stack. Being able to discern the best solution for our particular business problem is an art. I'd like to explore some decisions we made at The Flokk and see how others have solved the same problems in their unique way, and in the process, improve everyone's ability (including my own :)) to make informed decisions.
