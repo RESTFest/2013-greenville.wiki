@@ -374,3 +374,16 @@ Receiving robot will speak the message out loud. If `preferred_voice` is availab
 ### Output
 
 None
+
+## `http://mogsie.com/2013/workflow/video`
+
+Given and input URL and a storage URL will download a video in any format and convert it to H.264/AAC (i.e. HTML5 video) and POST it to the storage URL. The storage URL can be any URL (pre-signed S3, etc.)
+
+### Input
+* `source_url`: The original video
+* `destination_url`: The converted HTML5 friendly video
+
+### Output
+
+None
+
