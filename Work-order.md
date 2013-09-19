@@ -353,7 +353,7 @@ None
 Will call a number and speak a message
 
 ### Input
-* `to`: The phone number to call
+* `to`: The phone number to call (E.164 format. +14042908411)
 * `text`: The message to say
 
 ### Output
