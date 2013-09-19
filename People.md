@@ -7,6 +7,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Adam Kliment](Adam Kliment)
  1. [Amit Easow](Amit Easow)
  1. [Ben Longden](Ben Longden)
+ 1. [Brad Fitzwater](Brad Fitzwater)
  1. [Brian Sletten](Brian Sletten)
  1. [Cameron Bytheway](Cameron-Bytheway)
  1. [David Zuelke](David Zuelke)
