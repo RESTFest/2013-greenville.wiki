@@ -337,15 +337,13 @@ None
 
 ## `http://mogsie.com/2013/workflow/tweetreader`
 
-Given a bit of text will translate from one language to another.
+Given twitter handle, read the user's last tweet
 
 ### Input
 * `handle`: the twitter user's username
-* `start`: the begin date of the date range to search on
-* `end`: the begin date of the date range to search on
 
 ### Output
 
-Audio of each tweet between the date range
+Audio of the user's last tweet
 
 None
