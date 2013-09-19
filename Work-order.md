@@ -361,3 +361,12 @@ Will call a number and speak a message
 ### Output
 
 None
+
+## `http://mogsie.com/2013/workflow/say-localized-text`
+
+Receiving robot will speak the message out loud. If `preferred_voice` is available on the robot handling the request, it will be used. If any voice of language `preferred_lang` is available, one of those voices will be used. You cannot specify both a preferred voice and language, voice will take precedence and if the preferred voice is not available the default voice will be used.
+
+### Input
+* `text`: (required) The text to speak
+* `preferred_voice`: (optional) The preferred voice
+* `preferred_lang`: (optional) The preferred language
