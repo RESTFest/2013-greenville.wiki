@@ -5,3 +5,5 @@ I primarily work in Python and Node. On twitter [@urthen](https://twitter.com/ur
 ## Talking
 
 I'd most like to talk about API Versioning. While I don't have an answer, of course, I can go through several approaches I've seen and considerations to factor in when planning your API.
+
+Here's slides for a previous iteration of this talk, I'd probably run through these: http://slid.es/michaelpratt/how-to-not-version-your-api
