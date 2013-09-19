@@ -319,3 +319,18 @@ Given a fragment of text, finds songs that match the contain the text as lyrics.
 ### Output
 
 None
+
+## `http://mogsie.com/2013/workflow/translate`
+
+Given a bit of text will translate from one language to another.
+
+### Input
+* `text`: the text to translate
+* `from`: the original source language
+* `to`: the desired output language
+
+### Output
+
+The translated text is the body of the POST on the `complete`
+
+None
