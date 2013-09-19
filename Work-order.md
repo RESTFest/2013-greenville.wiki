@@ -258,3 +258,14 @@ Generate a math problem
 
 * `problem`: (required string) A human readable representation of the text problem.
 * `solution`: (required string) The expected answer.
+
+## `http://mogsie.com/2013/workflow/youtube-searcher`
+
+Render an embed of the top result for the search term
+
+### Input
+* `search-term`: Term to search for
+
+### Output
+
+None
