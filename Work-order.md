@@ -234,3 +234,15 @@ Requests some textual input, typically from a user.  Mainly for demonstration pu
 
 ### Output
 * `text`: (required string) The new piece of text provided by the user.
+
+## `http://mogsie.com/2013/workflow/ReadToMe`
+
+Converts text to speech and plays on your speaker
+
+### Input
+* `text`: (required string) text to read
+* `volume` (optional number between 0 and 100) volume to play the sound
+
+### Output
+
+none
