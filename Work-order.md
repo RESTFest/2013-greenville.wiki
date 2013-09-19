@@ -307,3 +307,15 @@ Brew a coffee
             ]   
         }   
     }
+
+
+## `http://mogsie.com/2013/workflow/song-match`
+
+Given a fragment of text, finds songs that match the contain the text as lyrics. Can then present the list and ideally let the user play the song.
+
+### Input
+* `lyric`: a fragment of song lyrics
+
+### Output
+
+None
