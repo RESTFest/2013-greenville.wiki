@@ -47,3 +47,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Matt Bishop](mattbishop)
  1. [Kyle Snavely](Kyle Snavely)
  1. [Alan Laidlaw](Alan Laidlaw)
+ 1. [Shelby Switzer](Shelby Switzer)
