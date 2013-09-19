@@ -295,7 +295,7 @@ Brew a coffee
 * 'coffee' a coffee string composed of the above
 
 ### Example WO
-{ 
+`{ 
     'type': 'restfest-coffee',
     'input': {
         'drink-type' : 'mocha',
@@ -305,4 +305,4 @@ Brew a coffee
             { 'type' : 'sugar',         'amount' : '1 cube' }
         ]   
     }   
-}
+}`
