@@ -75,7 +75,7 @@ Is this possible? Does it solve a real problem? Let's find out!
        <ul>
           <!-- copy this line and fill in your people page & name -->
           <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
-<li>HTTP as a state machine - An intro to Erlang/Webmachine<a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></li>
+<li>HTTP as a state machine - An intro to Erlang/Webmachine - <a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></li>
           <li><a href="#">[Your Name Goes Here]</a></li>
        </ul>
     </td>
@@ -203,7 +203,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
        <ul>
           <!-- copy this line and fill in your people page & name -->
           <li><a href="#">Rob Zazueta</a></li>
-
+          <li><a href="#">Jason Rudolph</a></li>
        </ul>
     </td>
   </tr>
