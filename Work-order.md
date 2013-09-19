@@ -326,8 +326,8 @@ Given a bit of text will translate from one language to another.
 
 ### Input
 * `text`: the text to translate
-* `from`: the original source language
-* `to`: the desired output language
+* `from`: the original source language. Use country code (i.e. 'en' for English)
+* `to`: the desired output language. Use country code (i.e. 'it' for Italian)
 
 ### Output
 
