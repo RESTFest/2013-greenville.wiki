@@ -347,3 +347,15 @@ Given twitter handle, read the user's last tweet
 Audio of the user's last tweet
 
 None
+
+## `http://mogsie.com/2013/workflow/call`
+
+Will call a number and speak a message
+
+### Input
+* `to`: The phone number to call
+* `text`: The message to say
+
+### Output
+
+None
