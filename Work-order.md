@@ -281,3 +281,28 @@ Send an email message to a given recipient.
 ### Output
 
 None
+
+## `http://mogsie.com/2013/workflow/restfest-coffee`
+
+Brew a coffee
+
+### Input
+* `drink-type`: Type of drink, e.g. 'mocha', 'coffee'
+* `size`: 'small', 'medium', or 'large'
+* `addons`: List of `{'type': 'some type', 'amount': 'an amount'}`s
+
+### Output
+* 'coffee' a coffee string composed of the above
+
+### Example WO
+{ 
+    'type': 'restfest-coffee',
+    'input': {
+        'drink-type' : 'mocha',
+        'size': 'small',
+        'addons' : [ 
+            { 'type' : 'half and half', 'amount' : '2oz' },
+            { 'type' : 'sugar',         'amount' : '1 cube' }
+        ]   
+    }   
+}
