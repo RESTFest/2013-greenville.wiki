@@ -269,3 +269,14 @@ Render an embed of the top result for the search term
 ### Output
 
 None
+
+## `http://mogsie.com/2013/workflow/email`
+
+Send an email message to a given recipient.
+
+### Input
+* `recipient`: Recipient email address
+
+### Output
+
+None
