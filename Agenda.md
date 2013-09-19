@@ -44,7 +44,12 @@ The hack day will center around a new media type designed for machine-to-machine
     <td>09:00-12::00</td>
     <td>
        StackDay/DemoDay<br />
-       Bring your tools, toys, and demos and show everyone what you're up to. 
+       Bring your tools, toys, and demos and show everyone what you're up to.
+       <ul>
+         <li>
+           Mark Foster - Crichton Library for ALPS-based response generation in services (early stage library).
+         </li>
+       </ul>
     </td>
   </tr>
   <tr>
