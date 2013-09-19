@@ -21,6 +21,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Howard Dierking](Howard-Dierking)
  1. [Jason Rudolph](Jason Rudolph)
  1. [Jake Levittt](Jake Levitt)
+ 1. [James Morgan](James Morgan)
  1. [Jessica Zehavi](Jessica Zehavi)
  1. [Joel Clermont](Joel Clermont)
  1. [Jon Gross](Jon Gross)
