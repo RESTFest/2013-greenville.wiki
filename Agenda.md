@@ -158,6 +158,8 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <!-- copy this line and fill in your people page & name -->
           <li><a href="#">[Your Name Goes Here]</a></li>
 <li><a href="#">Alan Laidlaw</a></li>
+          <li><a href="#">Jason Rudolph</a></li>
+
        </ul>
     </td>
   </tr>
