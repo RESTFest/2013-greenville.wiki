@@ -331,7 +331,9 @@ Given a bit of text will translate from one language to another.
 
 ### Output
 
-The translated text is the body of the POST on the `complete`
+The translated text is the body of the POST on the `complete` via a JSON string in the format:
+
+{"translated": "some translated text"}
 
 None
 
