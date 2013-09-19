@@ -5,3 +5,5 @@
 [Erlend Hamnaberg](Erlend Hamnaberg) - Diverse libraries and tools.
 
 [Todd Fredrich](Todd Fredrich) - [RestExpress](https://github.com/RestExpress/RestExpress) and supporting tools and plugins.
+
+[Adam Kliment](Adam Kliment) & [Zdenek Nemec](Zdenek Nemec (Z\)) – API Documentation in Continuous Integration
