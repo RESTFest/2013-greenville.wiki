@@ -1,0 +1,1 @@
+I am relatively new to programming and spend most of my time coding web apps in Ruby on Rails, writing awesome web content and poetry, and getting into trouble outdoors. I'm stoked to learn more about REST and expand my code horizons. 
