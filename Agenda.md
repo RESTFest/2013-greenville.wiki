@@ -117,7 +117,7 @@ Is this possible? Does it solve a real problem? Let's find out!
           <li><s>How to train a 400 lb gorilla <a href="https://github.com/RESTFest/2013-greenville/wiki/Amit-Easow">Amit Easow</a></s></li>
           <li><s>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></s></li>
           <li><s>Overview of the .NET HttpClient class <a href="https://github.com/RESTFest/2013-greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></s></li>
-          <li>Management APIs <a href="https://github.com/RESTFest/2013-greenville/wiki/Ken%20Anderson">Ken Anderson</a></li>
+          <li><s>Management APIs <a href="https://github.com/RESTFest/2013-greenville/wiki/Ken%20Anderson">Ken Anderson</a></s></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
