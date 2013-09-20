@@ -239,7 +239,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <li><a href="https://github.com/RESTFest/2013-greenville/wiki/JonGross">Jon Gross</a></li>
 
           <li><a href="Michael Pratt">Michael Pratt</a> - Versioning Strategies</li>
-          <li><a href="Howard Dierking">Howard Dierking</a> - REST, the cloud, and the next version of the NuGet API</li>
+          <li><a href="Howard Dierking">Howard Dierking</a> - REST, my butt, and the next version of the NuGet API</li>
        </ul>
     </td>
   </tr>
@@ -259,6 +259,9 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <li><a href="https://github.com/restfest/2013-greenville/wiki/Zdenek%20Nemec%20(Z)">Zdenek Nemec</a></li>
          <li>
           <a href="https://github.com/RESTFest/2013-greenville/wiki/MattBishop">Matt Bishop</a></li> - The REST chasm we face, and a way to get over it.
+         </li>
+<li>
+          <a href="https://github.com/RESTFest/2013-greenville/wiki/Ben-Longden">Ben Longden</a></li> - Zoom
          </li>
        </ul>
     </td>
