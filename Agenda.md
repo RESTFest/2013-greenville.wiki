@@ -90,11 +90,11 @@ Is this possible? Does it solve a real problem? Let's find out!
        <ol>
           <!-- copy this line and fill in your people page & name -->
 <li><s>HTTP as a state machine - An intro to Erlang/Webmachine - <a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></s></li>
-<li>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></li>
-<li>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></li>
-          <li>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></li>
+<li><s>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></s></li>
+<li><s>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></s></li>
+          <li><s>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></s></li>
           <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
-  <li>Science! REST! - <a href="https://github.com/RESTFest/2013-greenville/wiki/Kyle%20Snavely">Kyle Snavely</a></li>
+  <li><s>Science! REST! - <a href="https://github.com/RESTFest/2013-greenville/wiki/Kyle%20Snavely">Kyle Snavely</a></s></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
