@@ -198,7 +198,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
     <td><b>Morning FiveInFive Talks</b> - Speakers TBD (about 7)<br/>
        <ul>
           <!-- copy this line and fill in your people page & name -->
-          <li><a href="#">[Your Name Goes Here]</a></li>
+          <li><a href="#">James Morgan</a></li>
 <li><a href="#">Alan Laidlaw</a></li>
           <li><a href="#">Jason Rudolph</a></li>
 <li><a href="#">Mark Foster</a></li>
