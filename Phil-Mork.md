@@ -1,0 +1,5 @@
+I'm a software professional both hands-on and leadership experience in architecting, designing, developing, deploying, tuning and trouble-shooting enterprise software applications, websites and infrastructure for companies ranging from start-up to Fortune 500.
+
+I'm currently working as a Solutions Architect dealing with eCommerce, Payments & Mobile areas of consumer banking at Bank of America. Dealing with transitioning from SOAP to REST in a highly secure and regulated environment, I'm looking forward to hearing from a wide variety of others experience with REST APIs, clients and thinking. 
+
+I've worked in eCommerce, financial services, and health care domains with emphasis on web, Java, J2EE, LAMP stack (Linux, Apache, MySQL, PHP), WordPress, WordPress Plugins and tuning, Drupal, commercial CMS, portal & SOA technologies. 
