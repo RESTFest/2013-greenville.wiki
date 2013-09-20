@@ -48,6 +48,8 @@ The hack day will center around a new media type designed for machine-to-machine
        <ul>
          <li>
            Mark Foster - Crichton Library for ALPS-based response generation in services (early stage library).
+           <a href="https://github.com/mdsol/crichton">Crichton Library</a>
+           <a href="https://github.com/fosrias/crichton-demo-service">Crichton Demo</a>
          </li>
        </ul>
     </td>
