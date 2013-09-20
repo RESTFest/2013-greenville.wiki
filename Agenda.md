@@ -220,7 +220,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
     <td><b>Afternoon FiveInFive Talks</b> - Speakers TBD (about 6)<br/>
        <ul>
           <!-- copy this line and fill in your people page & name -->
-          <li><a href="#">Rob Zazueta</a></li>
+          <li>[Rob Zazueta](Rob Zazueta)</li>
        </ul>
     </td>
   </tr>
