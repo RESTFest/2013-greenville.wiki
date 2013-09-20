@@ -34,8 +34,8 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"><a href="http://www.infoq.com/presentations/We-Really-Dont-Know-How-To-Compute">Gerald Sussman:  We Really Don't Know How To Compute</a></td>
-    <td valign="top"><a href="http://stackoverflow.com/questions/432922/significant-new-inventions-in-computing-since-1980">Alan Kay:  Significant New Inventions in Computing since 1980</a></td>
+    <td valign="top"><a href="http://www.infoq.com/presentations/We-Really-Dont-Know-How-To-Compute">Gerald Sussman:  We Really Don't Know How To Compute</a>
+    <a href="http://stackoverflow.com/questions/432922/significant-new-inventions-in-computing-since-1980">Alan Kay:  Significant New Inventions in Computing since 1980</a></td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
