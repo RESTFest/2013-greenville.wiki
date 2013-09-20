@@ -114,8 +114,8 @@ Is this possible? Does it solve a real problem? Let's find out!
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
        <ol>
           <li><s>I do not get REST level 3 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Aaron%20Fleckenstein">Aaron Fleckenstein</a></s></li>
-          <li><s>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></s></li>
           <li><s>How to train a 400 lb gorilla <a href="https://github.com/RESTFest/2013-greenville/wiki/Amit-Easow">Amit Easow</a></s></li>
+          <li>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></li>
           <li>Overview of the .NET HttpClient class <a href="https://github.com/RESTFest/2013-greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></li>
           <li>Management APIs <a href="https://github.com/RESTFest/2013-greenville/wiki/Ken%20Anderson">Ken Anderson</a></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
