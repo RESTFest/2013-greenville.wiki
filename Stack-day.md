@@ -1,5 +1,3 @@
-[Cameron Bytheway](Cameron Bytheway)
-
 [Erlend Hamnaberg](Erlend Hamnaberg) - Diverse libraries and tools.
 
 [Todd Fredrich](Todd Fredrich) - [RestExpress](https://github.com/RestExpress/RestExpress) and supporting tools and plugins.
@@ -8,6 +6,7 @@
 
 [Ryan Leckey](Ryan Leckey) - [Armet](https://github.com/armet/python-armet)
 
+[Cameron Bytheway](Cameron Bytheway)
 
 ### sick :(
 
