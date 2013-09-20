@@ -83,19 +83,37 @@ Is this possible? Does it solve a real problem? Let's find out!
   </tr>
   <tr>
     <td></td>
-    <td>13:30-16:30</td>
+    <td>13:30-14:45</td>
     <td>
-       <b>Five-In-Five Talks</b> - Speakers TBD (about 15)<br />
+       <b>Five-In-Five Talks, Volume One</b> - Speakers TBD (about 5)<br />
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
-       <ul>
+       <ol>
           <!-- copy this line and fill in your people page & name -->
           <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
-<li>HTTP as a state machine - An intro to Erlang/Webmachine - <a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></li>
+<li><s>HTTP as a state machine - An intro to Erlang/Webmachine - <a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></s></li>
 <li>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></li>
 <li>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></li>
           <li>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></li>
           <li><a href="#">[Your Name Goes Here]</a></li>
-       </ul>
+       </ol>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>14:45-15:00</td>
+    <td>
+       Coffee Break
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>15:00-16:30</td>
+    <td>
+       <b>Five-In-Five Talks, Volume Two</b> - Speakers TBD (about 6)<br />
+       <b>Be sure to your first slide has your name and talk title (for video slate)</b>
+       <ol>
+          <li><a href="#">[Your Name Goes Here]</a></li>
+       </ol>
     </td>
   </tr>
   <tr>
