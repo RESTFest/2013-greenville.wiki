@@ -51,6 +51,11 @@ The hack day will center around a new media type designed for machine-to-machine
            <a href="https://github.com/mdsol/crichton">Crichton Library</a>
            <a href="https://github.com/fosrias/crichton-demo-service">Crichton Demo</a>
          </li>
+         <li>
+           Ryan Leckey - Python Armet and the Armet pattern
+           <a href="https://github.com/armet">Armet Project</a>
+           <a href="https://github.com/armet/python-armet">Python Armet</a>
+         </li>
        </ul>
     </td>
   </tr>
