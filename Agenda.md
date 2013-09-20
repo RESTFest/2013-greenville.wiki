@@ -55,6 +55,10 @@ The hack day will center around a new media type designed for machine-to-machine
            Ryan Leckey - Python Armet and the Armet pattern
            <a href="https://github.com/armet/python-armet">Python Armet</a>
          </li>
+         <li>
+           Rob Zazueta - I/O Docs and it's possible future<br />
+           <a href="https://github.com/mashery/iodocs">I/O Docs</a>
+         </li>
        </ul>
     </td>
   </tr>
