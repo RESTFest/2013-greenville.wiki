@@ -93,7 +93,6 @@ Is this possible? Does it solve a real problem? Let's find out!
 <li><s>HTTP as a state machine - An intro to Erlang/Webmachine - <a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></s></li>
 <li>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></li>
 <li>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></li>
-          <li>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></li>
           <li>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
@@ -114,6 +113,7 @@ Is this possible? Does it solve a real problem? Let's find out!
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
        <ol>
           <li>I do not get REST level 3 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Aaron%20Fleckenstein">Aaron Fleckenstein</a></li>
+          <li>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
