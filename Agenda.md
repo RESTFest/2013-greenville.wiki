@@ -94,7 +94,7 @@ Is this possible? Does it solve a real problem? Let's find out!
 <li>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></li>
 <li>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></li>
           <li>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></li>
-          <li><a href="_edit">[Your Name Goes Here]</a></li>
+          <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
   </tr>
@@ -112,7 +112,7 @@ Is this possible? Does it solve a real problem? Let's find out!
        <b>Five-In-Five Talks, Volume Two</b> - Speakers TBD (about 6)<br />
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
        <ol>
-          <li><a href="_edit">[Your Name Goes Here]</a></li>
+          <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
   </tr>
