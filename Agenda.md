@@ -230,7 +230,9 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <!-- copy this line and fill in your people page & name -->
           <li><a href="Ryan J. McDonough">Ryan J. McDonough</a></li>
           <li><a href="Jake Levitt">Jake Levitt</a></li>
-          <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Eric%20Oestrich">Eric Oestrich</a></li>
+          <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Eric%20Oestrich">Eric Oestrich</a>
+</li>
+          <li><a href="Michael Pratt">Michael Pratt</a> - Versioning Strategies</li>
        </ul>
     </td>
   </tr>
