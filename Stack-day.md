@@ -14,7 +14,7 @@
 
 [Leonard Richardson](Leonard Richardson) - Some Python tools for text processing, notably [TextBlob](http://textblob.readthedocs.org/en/latest/)
 
-[Max Thayer](http://www.maxthayer.org/) - Using API Specifications and CouchApps to dismantle monopoly.
+[Max Thayer](http://www.maxthayer.org/) - Using API Specifications and CouchApps to dismantle monopoly; also, [EggChair](https://github.com/garbados/egg_chair)
 
 ### sick :(
 
