@@ -41,7 +41,7 @@ The hack day will center around a new media type designed for machine-to-machine
   </tr>
   <tr>
     <td></td>
-    <td>09:00-12::00</td>
+    <td>09:00-12:00</td>
     <td>
        StackDay/DemoDay<br />
        Bring your tools, toys, and demos and show everyone what you're up to.
@@ -53,7 +53,6 @@ The hack day will center around a new media type designed for machine-to-machine
          </li>
          <li>
            Ryan Leckey - Python Armet and the Armet pattern
-           <a href="https://github.com/armet">Armet Project</a>
            <a href="https://github.com/armet/python-armet">Python Armet</a>
          </li>
        </ul>
