@@ -93,7 +93,7 @@ Is this possible? Does it solve a real problem? Let's find out!
 <li><s>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></s></li>
 <li><s>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></s></li>
           <li><s>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></s></li>
-          <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
+          <li><s>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></s></li>
   <li><s>Science! REST! - <a href="https://github.com/RESTFest/2013-greenville/wiki/Kyle%20Snavely">Kyle Snavely</a></s></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
