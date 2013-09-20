@@ -2,6 +2,8 @@
 
 [Tom Brooke] (Tom Brooke)
 
+[Larry Staton Jr.](https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.)
+
 **Saturday Morning**
 
 [Aaron Fleckenstein](Aaron Fleckenstein)
