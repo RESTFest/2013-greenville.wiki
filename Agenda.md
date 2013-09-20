@@ -198,7 +198,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
 <li><a href="#">Alan Laidlaw</a></li>
           <li><a href="#">Jason Rudolph</a></li>
 <li><a href="#">Mark Foster</a></li>
-<li><a href="#">Matt Brown</a></li>
+<li><a href="Matt Brown">Matt Brown</a></li>
 <li>Hypermedia API Docs: Are we doing it wrong? <a href="https://github.com/restfest/2013-greenville/wiki/Luke%20Stokes">Luke Stokes</a></li>
        </ul>
     </td>
