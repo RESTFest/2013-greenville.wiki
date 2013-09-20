@@ -94,6 +94,7 @@ Is this possible? Does it solve a real problem? Let's find out!
 <li>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></li>
           <li>Linking Wars 2013 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Todd%20Fredrich">Todd Fredrich</a></li>
           <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
+  <li>Science! REST! - <a href="https://github.com/RESTFest/2013-greenville/wiki/Kyle%20Snavely">Kyle Snavely</a></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
