@@ -266,6 +266,9 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
          <li>
           <a href="#">Brad Fitzwater</a>
          </li>
+         <li>
+          <a href="https://github.com/RESTFest/2013-greenville/wiki/Ryan-Leckey">Ryan Leckey</a></li>
+         </li>
        </ul>
     </td>
   </tr>
