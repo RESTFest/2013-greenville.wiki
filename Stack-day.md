@@ -8,10 +8,10 @@
 
 [Cameron Bytheway](Cameron Bytheway)
 
+[Mark Foster](Mark Foster) - [Crichton](https://github.com/mdsol/crichton) Library [Demo] (https://github.com/fosrias/crichton-demo-service) for ALPS-based response generation in services (early stage library). 
+
 ### sick :(
 
 [Jessica Zehavi](Jessica Zehavi) - Demo of project tracking / visualization application
 
 [Rob Zazueta](Rob Zazueta) - [I/O Docs](https://github.com/mashery/iodocs) and it's future.
-
-[Mark Foster](Mark Foster) - [Crichton](https://github.com/mdsol/crichton) Library [Demo] (https://github.com/fosrias/crichton-demo-service) for ALPS-based response generation in services (early stage library). 
