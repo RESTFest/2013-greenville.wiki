@@ -244,11 +244,12 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
   </tr>
   <tr>
     <td></td>
-    <td>5:45-17:00</td>
+    <td>15:45-17:00</td>
     <td><b>Afternoon FiveInFive Talks</b> - Speakers TBD (about 6)<br/>
        <ul>
           <!-- copy this line and fill in your people page & name -->
           <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Rob-Zazueta">Rob Zazueta</a></li>
+          <li><a href="https://github.com/restfest/2013-greenville/wiki/Zdenek%20Nemec%20(Z)">Zdenek Nemec</a></li>
        </ul>
     </td>
   </tr>
