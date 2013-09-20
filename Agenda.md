@@ -118,6 +118,7 @@ Is this possible? Does it solve a real problem? Let's find out!
           <li><s>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></s></li>
           <li><s>Overview of the .NET HttpClient class <a href="https://github.com/RESTFest/2013-greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></s></li>
           <li><s>Management APIs <a href="https://github.com/RESTFest/2013-greenville/wiki/Ken%20Anderson">Ken Anderson</a></s></li>
+<li><s>A few thoughts on Content and Browsers<a href="#">Alan Laidlaw</a></s></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
@@ -198,7 +199,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
     <td><b>Morning FiveInFive Talks</b> - Speakers TBD (about 7)<br/>
        <ul>
           <!-- copy this line and fill in your people page & name -->
-          <li>What will they think of your API in 5 years? <a href="#">James Morgan</a> </li><li><a href="#">Alan Laidlaw</a></li>
+          <li>What will they think of your API in 5 years? <a href="#">James Morgan</a> </li>
           <li><a href="#">Jason Rudolph</a></li>
 <li><a href="#">Mark Foster</a></li>
 <li><a href="Matt Brown">Matt Brown</a></li>
