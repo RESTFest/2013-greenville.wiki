@@ -9,5 +9,6 @@
 [Ryan Leckey](Ryan Leckey) - [Armet](https://github.com/armet/python-armet)
 
 
-sick :(
+### sick :(
+
 [Jessica Zehavi](Jessica Zehavi) - Demo of project tracking / visualization application
