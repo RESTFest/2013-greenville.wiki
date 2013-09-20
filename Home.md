@@ -23,19 +23,19 @@ Welcome to the 2013-greenville wiki!
  * [**RESTFest.org**](http://www.restfest.org/)
  * [People](wiki/People)
  * [Agenda](wiki/Agenda)
-  * Thursday
-   * [Hack Day Thursday(draft)](wiki/Hack Day)
-  * Friday
-   * [Stack Day Friday](wiki/Stack-Day)
-   * [Keynote Friday](wiki/Keynote)
-  * Saturday
-   * [Talk Day Saturday](wiki/Talks)
-   * [Closing Celebration](wiki/Closing-Celebration)
+   * Thursday
+     * [Hack Day Thursday(draft)](wiki/Hack Day)
+   * Friday
+     * [Stack Day Friday](wiki/Stack-Day)
+     * [Keynote Friday](wiki/Keynote)
+   * Saturday
+     * [Talk Day Saturday](wiki/Talks)
+     * [Closing Celebration](wiki/Closing-Celebration)
  * [Travel](wiki/Travel)
-  * [Lodging](wiki/Lodging)
-  * [Food](wiki/Food)
-  * [Drinks/Dining Out](wiki/Drinks-Dining-Out)
-  * [Snacks Onsite](wiki/Snacks-Onsite)
+   * [Lodging](wiki/Lodging)
+   * [Food](wiki/Food)
+   * [Drinks/Dining Out](wiki/Drinks-Dining-Out)
+   * [Snacks Onsite](wiki/Snacks-Onsite)
  * [What is RESTFest?](wiki/What-Is-RestFest)
-  * [Read about Unconferences](wiki/Unconference)
-  * [How Do I Sign Up for RESTFest 2013?](wiki/Sign-Up)
+   * [Read about Unconferences](wiki/Unconference)
+   * [How Do I Sign Up for RESTFest 2013?](wiki/Sign-Up)
