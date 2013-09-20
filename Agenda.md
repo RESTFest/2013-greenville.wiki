@@ -118,7 +118,7 @@ Is this possible? Does it solve a real problem? Let's find out!
           <li><s>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></s></li>
           <li><s>Overview of the .NET HttpClient class <a href="https://github.com/RESTFest/2013-greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></s></li>
           <li><s>Management APIs <a href="https://github.com/RESTFest/2013-greenville/wiki/Ken%20Anderson">Ken Anderson</a></s></li>
-<li><s>A few thoughts on Content and Browsers<a href="#">Alan Laidlaw</a></s></li>
+<li><s>A few thoughts on Content and Browsers<a href="#"> Alan Laidlaw</a></s></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
