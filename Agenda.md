@@ -114,6 +114,7 @@ Is this possible? Does it solve a real problem? Let's find out!
        <ol>
           <li>I do not get REST level 3 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Aaron%20Fleckenstein">Aaron Fleckenstein</a></li>
           <li>Zooming Out - <a href="https://github.com/RESTFest/2013-greenville/wiki/Larry-Staton-Jr.">Larry Staton Jr.</a></li>
+          <li>How to train a 400 lb gorilla <a href="https://github.com/RESTFest/2013-greenville/wiki/Amit-Easow">Amit Easow</a></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
