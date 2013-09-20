@@ -92,6 +92,7 @@ Is this possible? Does it solve a real problem? Let's find out!
           <li>Working with REST in WordPress - <a href="https://github.com/RESTFest/2013-greenville/wiki/Doug%20Cone">Doug Cone</a></li>
 <li>HTTP as a state machine - An intro to Erlang/Webmachine - <a href="https://github.com/RESTFest/2013-greenville/wiki/Joel%20Clermont">Joel Clermont</a></li>
 <li>SSEC to REST - very early computer history to REST <a href="https://github.com/RESTFest/2013-greenville/wiki/Tom%20Brooke">Tom Brooke</a></li>
+<li>Experience report, writing an order system using hypermedia <a href="https://github.com/RESTFest/2013-greenville/wiki/Erlend%20Hamnaberg">- Erlend Hamnaberg</a></li>
           <li><a href="#">[Your Name Goes Here]</a></li>
        </ul>
     </td>
