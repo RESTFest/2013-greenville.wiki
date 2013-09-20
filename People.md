@@ -32,6 +32,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Luke Stokes](Luke Stokes)
  1. [Manoj Agarwal](Manoj Agarwal)
  1. [Mark Foster](Mark Foster)
+ 1. [Matt Brown] (Matt Brown)
  1. [Michael Pratt](Michael-Pratt)
  1. [Mike Amundsen](Mike-Amundsen)
  1. [Noah Fontes](Noah Fontes)
