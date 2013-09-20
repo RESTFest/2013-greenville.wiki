@@ -23,6 +23,32 @@ It would be cool to have the attendees write small workers that can do various t
 
 To do this, a simple server has been created that can add work to various queues.  The main work that needs to be done on the hack day is to define different types of work with their inputs and outputs; not very hard.
 
+# Implementations
+
+The hack day resulted in quite a few robots and work item types:
+
+* Prompt a human for some text input
+* Play a wav-file [impl](https://github.com/hamnis/restfest-hackday)
+* Read a word / sentence out loud
+* Create maths problems [impl](https://bitbucket.org/joelclermont/math-test)
+* Show a youtube clip based on a search word
+* Send an e-mail
+* Take an order for a cup of coffee
+* Match lyrics from a song
+* Translate a word/sentence from one language to another
+* Call a phone number and read a sentence out loud
+* Read a word / sentence out loud using a localized voice
+* Download and transcode a video file into HTML5 capable video and upload it somewhere
+
+During the hack day we wired some of these workers together to form (albeit simple) workflows. Most of these involved asking a human for input, since coordinating workers to be available for a big bang demo would have stolen too much time.
+
+- Input → Youtube searcher: An input robot prompts for a YouTube search text, which is fed to the youtube searcher.  The searcher (different robot) then displays a video.
+- Input → email: An input robot prompts for an e-mail address, which is added to an e-mail work item.  The email robot then sends that email a little hello world email.
+- Input → maths: An input robot prompts for the desired difficulty, which is added to a math work item.  The math robot sees this and makes a maths problem, and its solution.
+- Input → wav: An input robot prompts for a URL of a wav file, which is added to a play sound work item.  A play sound robot then sees this and plays the sound.
+
+(more examples to come)
+
 
 ### Metacomments  (from mogsie to mogsie)
 
