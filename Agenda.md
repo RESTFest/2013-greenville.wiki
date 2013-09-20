@@ -59,6 +59,9 @@ The hack day will center around a new media type designed for machine-to-machine
            Rob Zazueta - I/O Docs and it's possible future<br />
            <a href="https://github.com/mashery/iodocs">I/O Docs</a>
          </li>
+         <li>
+           Matt Bishop - The REST chasm we face, and a way to get over it.
+         </li>
        </ul>
     </td>
   </tr>
