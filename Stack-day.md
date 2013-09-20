@@ -12,6 +12,8 @@
 
 [Mark Foster](Mark Foster) - [Crichton](https://github.com/mdsol/crichton) Library [Demo] (https://github.com/fosrias/crichton-demo-service) for ALPS-based response generation in services (early stage library). 
 
+[Leonard Richardson](Leonard Richardson) - Some Python tools for text processing, notably [TextBlob](http://textblob.readthedocs.org/en/latest/)
+
 ### sick :(
 
 [Jessica Zehavi](Jessica Zehavi) - Demo of project tracking / visualization application
