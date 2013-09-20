@@ -19,3 +19,5 @@
 [Cameron Bytheway](Cameron Bytheway)
 
 [Zdenek Nemec](Zdenek Nemec (Z\))
+
+[Howard Dierking](Howard Dierking)
