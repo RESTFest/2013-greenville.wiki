@@ -113,6 +113,7 @@ Is this possible? Does it solve a real problem? Let's find out!
        <b>Be sure to your first slide has your name and talk title (for video slate)</b>
        <ol>
           <li>I do not get REST level 3 - <a href="https://github.com/RESTFest/2013-greenville/wiki/Aaron%20Fleckenstein">Aaron Fleckenstein</a></li>
+<li>Science! REST! - <a href="https://github.com/RESTFest/2013-greenville/wiki/Kyle%20Snavely">Kyle Snavely</a></li>
           <li><a href="Agenda/_edit">[Your Name Goes Here]</a></li>
        </ol>
     </td>
