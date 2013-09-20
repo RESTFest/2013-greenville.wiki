@@ -64,3 +64,6 @@ During the hack day we wired some of these workers together to form (albeit simp
 
 
 to be continued
+
+## Git Repos
+* [Ruby Work Order Worker library with examples](https://github.com/eric1234/work-order-worker)
