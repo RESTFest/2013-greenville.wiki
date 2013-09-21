@@ -243,7 +243,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <li><a href="https://github.com/RESTFest/2013-greenville/wiki/JonGross">Jon Gross</a></li>
 
           <li><a href="Michael Pratt">Michael Pratt</a> - Versioning Strategies</li>
- <li><a href="Mohit Mehta">Mohit Mehta</a> Interface Governance</li>
+ <li><a href="Mohit Mehta">Mohit Mehta</a> - Interface Governance in the Enterprise</li>
 
           <li><a href="Howard Dierking">Howard Dierking</a> - REST, the cloud, and the next version of the NuGet API</li>
 <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Phil%20Harvey">Phil Harvey</a></li>
