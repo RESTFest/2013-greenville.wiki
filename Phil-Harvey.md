@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">How HTTP caching allowed us to offload traffic to our Apache servers and build a faster user experience for the new Dave Ramsey Online Video Channel.</td>
+    <td valign="top">How HTTP caching allowed us to offload traffic to our Apache servers and build a faster user experience for <a href="http://www.daveramsey.com/show/">The Dave Ramsey Show</a> video channel.</td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
