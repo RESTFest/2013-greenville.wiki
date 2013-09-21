@@ -208,7 +208,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
 <li><a href="Matt Brown">Matt Brown</a></li>
 <li>Hypermedia API Docs: Are we doing it wrong? - <a href="https://github.com/restfest/2013-greenville/wiki/Luke%20Stokes">Luke Stokes</a></li>
 <li><a href="#">Mercedes Coyle</a></li>
-<li><a href="#">Cameron Bytheway</a></li>
+<li><a href="http://camshaft.github.io/restfest-2013/">Cameron Bytheway</a></li>
 <li>Is REST good for your health? - <a href="#">Forrest Galloway</a></li>
        </ul>
     </td>
