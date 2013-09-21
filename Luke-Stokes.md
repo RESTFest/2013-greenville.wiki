@@ -24,7 +24,7 @@ When I'm not coding, I enjoy reading, watching movies, playing disc golf or talk
         <li><a href="mailto:luke^DOT^stokes^AT^foxycart^DOT^com">luke-DOT-stokes-AT-foxycart-DOT-com</a></li>
       </ul>    
     </td>
-  <tr>
+  </tr>
 </table>
 
 <h3>Proposed Talks</h3>
