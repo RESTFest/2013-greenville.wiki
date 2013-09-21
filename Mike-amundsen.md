@@ -92,7 +92,11 @@ Is this possible? Does it solve a real problem? Let's find out!
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">(available at event)</td>
+    <td valign="top">
+<a href="https://docs.google.com/presentation/d/1kWeqnKGhVbKeCEXgKPBF1NeXBooh0YLbHHakF6OMOzI/edit?usp=sharing">
+Describing the Possible with ALPS.
+</a>
+   </td>
   </tr>
 </table>
 <!--
