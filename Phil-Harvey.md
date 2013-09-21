@@ -21,22 +21,18 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">TBD</th>
+    <th valign="top" align="left">HTTP Caching FTW ("For The Win")</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">TBD</td>
+    <td valign="top">Intermediate-Advanced</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">TBD</td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">TBD</td>
+    <td valign="top">How HTTP caching allowed us to offload traffic to our Apache servers and build a faster user experience for the new Dave Ramsey Online Video Channel.</td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
+    <td valign="top"><a href="http://www.slideshare.net/philharveyx/http-caching-ftw-rest-fest-2013">http://www.slideshare.net/philharveyx/http-caching-ftw-rest-fest-2013</a></td>
   </tr>
 </table>
