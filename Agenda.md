@@ -288,6 +288,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
   <tr>
     <td></td>
     <td>19:00-????</td>
-    <td><b>After Party at <a href="http://goo.gl/maps/qVHMf">Nose Dive</a></b></td>
+    <td><b>After Party at <a href="http://goo.gl/maps/qVHMf">Nose Dive</a></b>
+<p>It's only a couple blocks south from the Venue--very near the Westin Poinset.</p></td>
   </tr> 
 </table>
