@@ -274,6 +274,9 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
          <li>
           <a href="https://github.com/RESTFest/2013-greenville/wiki/Ryan-Leckey">Ryan Leckey</a></li>
          </li>
+         <li>
+          <a href="https://github.com/RESTFest/2013-greenville/wiki/Noah-Fontes">Noah Fontes</a></li>
+         </li>
        </ul>
     </td>
   </tr>
