@@ -266,7 +266,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Rob-Zazueta">Rob Zazueta</a> - Explaining REST/APIs to your business unit (Slides: <a href="https://docs.google.com/file/d/0BwFwgk6VPtRNdVU0WHlRTmxtUTg/edit?usp=sharing">Clicky click</a>)</li>
           <li><a href="https://github.com/restfest/2013-greenville/wiki/Zdenek%20Nemec%20(Z)">Zdenek Nemec</a></li>
          <li>
-          <a href="https://github.com/RESTFest/2013-greenville/wiki/MattBishop">Matt Bishop</a></li> - The REST chasm we face, and a way to get over it.
+          <a href="https://github.com/RESTFest/2013-greenville/wiki/MattBishop">Matt Bishop</a></li> - <a href="http://www.slideshare.net/matt_bishop5/hateoas-apis-is-are-about-relationships">The REST chasm we face.</a>
          </li>
 <li>
           <a href="https://github.com/RESTFest/2013-greenville/wiki/Ben-Longden">Ben Longden</a></li> - Zoom
