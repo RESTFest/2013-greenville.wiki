@@ -21,3 +21,5 @@
 #### The Art of Trade-offs (Choices made while building [The Flokk](https://www.theflokk.com))
 
 We are all in the business of making choices. Every decision made comes with a trade-off; whether it's the media type, the architecture, or the stack. Being able to discern the best solution for our particular business problem is an art. I'd like to explore some decisions we made at The Flokk and see how others have solved the same problems in their unique way, and in the process, improve everyone's ability (including my own :)) to make informed decisions.
+
+[Slides](http://camshaft.github.io/restfest-2013/)
