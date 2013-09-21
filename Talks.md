@@ -16,6 +16,8 @@
 
 **Saturday Afternoon**
 
+[Bianca Gandolfo](Bianca Gandolfo)
+
 [Matt Brown](Matt Brown)
 
 [Cameron Bytheway](Cameron Bytheway)
