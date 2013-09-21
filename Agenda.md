@@ -241,7 +241,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <li><a href="Jake Levitt">Jake Levitt</a></li>
           <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Eric%20Oestrich">Eric Oestrich</a>
  - <a href="http://rad-example.herokuapp.com/">RAD Example</a></li>
-          <li><a href="https://github.com/RESTFest/2013-greenville/wiki/JonGross">Jon Gross</a></li>
+          <li><s><a href="https://github.com/RESTFest/2013-greenville/wiki/JonGross">Jon Gross</a></s>: something came up and I have to leave early.  Arg!</li>
 
           <li><a href="Michael Pratt">Michael Pratt</a> - Versioning Strategies</li>
  <li><a href="Mohit Mehta">Mohit Mehta</a> - Interface Governance in the Enterprise</li>
