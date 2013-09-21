@@ -244,6 +244,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
 
           <li><a href="Michael Pratt">Michael Pratt</a> - Versioning Strategies</li>
           <li><a href="Howard Dierking">Howard Dierking</a> - REST, my butt, and the next version of the NuGet API</li>
+<li><a href="https://github.com/RESTFest/2013-greenville/wiki/Phil%20Harvey">Phil Harvey</a></li>
        </ul>
     </td>
   </tr>
