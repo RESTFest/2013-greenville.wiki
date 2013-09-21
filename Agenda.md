@@ -288,6 +288,6 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
   <tr>
     <td></td>
     <td>19:00-????</td>
-    <td><b><a href="https://github.com/RESTFest/2012-greenville/wiki/Closing-Celebration">After Party</a></b> <i></i></td>
+    <td><b>After Party at <a href="http://goo.gl/maps/qVHMf">Nose Dive</a></b></td>
   </tr> 
 </table>
