@@ -24,4 +24,4 @@
 
 [Howard Dierking](Howard Dierking)
 
-[Josh Miller](Josh Miller)
+[Josh Miller](Josh Miller) - <a href="https://docs.google.com/presentation/d/1O7onS-fQzf1Wlx4emv-8Nzx6oIvIJ4k6nX9HEB4BaiM/pub?start=true&loop=false&delayms=3000">Slides</a>
