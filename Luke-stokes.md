@@ -46,6 +46,6 @@ If we want more people building and using Hypermedia APIs, we'll have to have to
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">I'll have some at the event</td>
+    <td valign="top"><a href="http://www.slideshare.net/LukeStokes/res-tfest-2013-5-in-5-26414412">On Slideshare</a></td>
   </tr>
 </table>
