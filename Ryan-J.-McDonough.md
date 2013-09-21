@@ -70,6 +70,6 @@ Moderate/Advanced (<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">(available at event)</td>
+    <td valign="top"><a href="http://www.slideshare.net/damnhandy/real-time-web-ap-is">Real-Time Web APIs</a></td>
   </tr>
 </table>
