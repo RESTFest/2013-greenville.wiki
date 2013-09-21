@@ -244,7 +244,7 @@ If you think the Y2K fizzle and the bursting of the dot-com bubble spelled the e
           <li><a href="https://github.com/RESTFest/2013-greenville/wiki/Bianca-Gandolfo">Bianca Gandolfo</a></li>
           <li><s><a href="https://github.com/RESTFest/2013-greenville/wiki/JonGross">Jon Gross</a></s>: something came up and I have to leave early.  Arg!</li>
 
-          <li><a href="Michael Pratt">Michael Pratt</a> - Versioning Strategies</li>
+          <li><a href="Michael Pratt">Michael Pratt</a> - <a href="http://slid.es/michaelpratt/how-to-not-version-your-api-5-in-5">Versioning Strategies</a></li>
  <li><a href="Mohit Mehta">Mohit Mehta</a> - Interface Governance in the Enterprise</li>
 
           <li><a href="Howard Dierking">Howard Dierking</a> - REST, the cloud, and the next version of the NuGet API</li>
