@@ -68,3 +68,4 @@ to be continued
 ## Git Repos
 * [Ruby Work Order Worker library with examples](https://github.com/eric1234/work-order-worker)
 * [Dynamic work order server in erlang](https://github.com/CamShaft/work-order-server)
+* [Massively Multiplayer Music Player](https://github.com/vrrobz/restfest2013-mmmp) — workers that play five second snippets of a song
