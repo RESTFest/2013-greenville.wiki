@@ -69,3 +69,5 @@ to be continued
 * [Ruby Work Order Worker library with examples](https://github.com/eric1234/work-order-worker)
 * [Dynamic work order server in erlang](https://github.com/CamShaft/work-order-server)
 * [Massively Multiplayer Music Player](https://github.com/vrrobz/restfest2013-mmmp) — workers that play five second snippets of a song
+* [Coffee ordering robot](https://github.com/ksnavely/restfest-2013)
+* [Text-to-speech](https://github.com/jmrgn/RestFest-HackDay) robot
