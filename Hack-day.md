@@ -71,3 +71,4 @@ to be continued
 * [Massively Multiplayer Music Player](https://github.com/vrrobz/restfest2013-mmmp) — workers that play five second snippets of a song
 * [Coffee ordering robot](https://github.com/ksnavely/restfest-2013)
 * [Text-to-speech](https://github.com/jmrgn/RestFest-HackDay) robot
+* [Scala sound playing robot](https://github.com/hamnis/restfest-hackday)
