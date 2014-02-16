@@ -6,7 +6,7 @@ Some possible topics for discussion:
  * Expanding Richardson's Level 3 to describe distinct sub-levels of hypermedia maturity
 
 Find me here:
-ted.epstein@modelsolv.com
-http://www.linkedin.com/in/tedepstein
-https://twitter.com/tedepstein
-http://www.modelsolv.com/blog/
+ * ted.epstein@modelsolv.com
+ * http://www.linkedin.com/in/tedepstein
+ * https://twitter.com/tedepstein
+ * http://www.modelsolv.com/blog/
