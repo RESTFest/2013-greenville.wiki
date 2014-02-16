@@ -53,3 +53,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Bianca Gandolfo](Bianca Gandolfo)
  1. [Phil Mork](Phil Mork)
  1. [Josh Miller](Josh Miller)
+ 1. [Ted Epstein](Ted Epstein)
