@@ -18,6 +18,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Erik Mogensen](Erik-Mogensen)
  1. [Erlend Hamnaberg](Erlend Hamnaberg)
  1. [Forrest Galloway](Forrest Galloway)
+ 1. [Francois Boudreault](Francois Boudreault)
  1. [Guille Carlos] (Guille Carlos)
  1. [Howard Dierking](Howard-Dierking)
  1. [Jake Levittt](Jake Levitt)
