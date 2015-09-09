@@ -386,3 +386,16 @@ Given and input URL and a storage URL will download a video in any format and co
 ### Output
 
 None
+
+## `http://mogsie.com/2013/workflow/make-chess-move`
+
+Receiving robot will receive a list of legal moves, pick one and send that as the result of the work. It is expected that some robots actually use some form of higher intelligence to make a good choice.
+
+### Input
+* `board`: (required) The FEN string of the current board
+* `legal-moves`: (required) An array of strings, each containing a single move (eg. [ "a4", "nxb6" ])
+
+### Output
+* `move`: (required) A string matching one of the strings from `legal-moves` input.
+
+
