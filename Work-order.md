@@ -394,6 +394,14 @@ Receiving robot will receive a list of legal moves, pick one and send that as th
 ### Input
 * `board`: (required) The FEN string of the current board
 * `legal-moves`: (required) An array of strings, each containing a single move (eg. [ "a4", "nxb6" ])
+* `transformations`: (optional) an object containing the transformation that would be applied for each legal move, to help clients with visualisations:
+
+    { "a3" : [ { "from": "a2", "to": "a3" } ],
+      "a4" : [ { "from": "a2", "to": "a4" } ],
+      "O-O-O" : [ { "from": "e1", "to": "c1" }, { "from": "a1", "to": "d1" } ],
+      ...
+    }
+
 
 ### Output
 * `move`: (required) A string matching one of the strings from `legal-moves` input.
