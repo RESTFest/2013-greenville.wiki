@@ -394,7 +394,7 @@ Receiving robot will receive a list of legal moves, pick one and send that as th
 ### Input
 * `board`: (required) The FEN string of the current board
 * `legal-moves`: (required) An array of strings, each containing a single move (eg. [ "a4", "nxb6" ])
-* `transformations`: (optional) an object containing the transformation that would be applied for each legal move, to help clients with visualisations:
+* `transformations`: (optional) an object containing the transformation that would be applied for each legal move, to help clients with visualisations (see visualisations, below):
 
     { "a3" : [ { "from": "a2", "to": "a3" } ],
       "a4" : [ { "from": "a2", "to": "a4" } ],
@@ -413,7 +413,7 @@ Receiving robot will receive the FEN string for a board, and a list of transform
 * `move`: The normal notation of the actual move e.g. `hx1=Q+` for display only
 * `before`: (required) The FEN string of the board before the move
 * `after`: (required) The FEN string of the board after the move
-* `transform`: (required) An array containing `from`, `to` and optionally `promoted`:
+* `transform`: (required) An array containing `from`, `to` (a piece has moved) optionally `promote` (when a piece changes into a new type), or a `remove` (when a piece is captured)
 
     [
       { "from": "e2", "to": "f3", "promote": "q" },
