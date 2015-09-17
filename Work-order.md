@@ -387,7 +387,7 @@ Given and input URL and a storage URL will download a video in any format and co
 
 None
 
-## `http://mogsie.com/2013/workflow/make-chess-move`
+## `http://mogsie.com/static/workflow/make-chess-move`
 
 Receiving robot will receive a list of legal moves, pick one and send that as the result of the work. It is expected that some robots actually use some form of higher intelligence to make a good choice.
 
@@ -398,7 +398,7 @@ Receiving robot will receive a list of legal moves, pick one and send that as th
 ### Output
 * `move`: (required) A string matching one of the strings from `legal-moves` input.
 
-## `http://mogsie.com/2013/workflow/visualize-chess-move`
+## `http://mogsie.com/static/workflow/visualize-chess-move`
 
 Receiving robot will receive the FEN string for a board, and a list of transformations that should be applied to the board, and the new FEN string for the board.  The "after" board is only useful for dumb visualisations
 ### Input
