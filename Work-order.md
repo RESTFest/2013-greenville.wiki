@@ -398,4 +398,22 @@ Receiving robot will receive a list of legal moves, pick one and send that as th
 ### Output
 * `move`: (required) A string matching one of the strings from `legal-moves` input.
 
+## `http://mogsie.com/2013/workflow/visualize-chess-move`
 
+Receiving robot will receive the FEN string for a board, and a list of transformations that should be applied to the board, and the new FEN string for the board.  The "after" board is only useful for dumb visualisations
+### Input
+* `move`: The normal notation of the actual move e.g. `hx1=Q+` for display only
+* `before`: (required) The FEN string of the board before the move
+* `after`: (required) The FEN string of the board after the move
+* `transform`: (required) An array containing `from`, `to` and optionally `promoted`:
+
+    [
+      { "from": "e2", "to": "f3", "promote": "q" },
+      { "remove": "f3" }
+    ]
+
+Transformations will be taken from chess.js' way of describing a move completely (actually returned from the move() operation) and will look something like this:
+
+
+### Output
+none, it is only expected to show a board somewhere.
